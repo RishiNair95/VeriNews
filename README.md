@@ -15,8 +15,24 @@ py -3.13 -m venv .venv
 CLI (same pipeline): `.venv\Scripts\python -m news_compare "climate policy" --days 7`
 (add `--json` for machine-readable output). Tests: `.venv\Scripts\python -m pytest`.
 
-Optional NewsAPI: put `NEWSAPI_KEY = "..."` in `.streamlit/secrets.toml` (git-ignored), or set the
-`NEWSAPI_KEY` environment variable. The key is sent in a header, never in the URL.
+Keys: copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` (git-ignored) and fill in
+`GEMINI_API_KEY` (free key at https://aistudio.google.com/apikey) and optionally `NEWSAPI_KEY`.
+Keys are sent in request headers, never in URLs.
+
+## Main workflow: arguments across outlets
+
+1. Search a topic (e.g. *delimitation bill*). Pick the **Google News edition** (default India).
+2. In **Results by outlet**, tick articles about the **same event**.
+3. In **Arguments across outlets**, press *Find arguments*. For each article the tool:
+   fetches the text → asks Gemini to list the arguments, each with a **verbatim excerpt** →
+   **checks in code that the excerpt really appears in the text** (anything else is dropped and counted) →
+   groups equivalent arguments across articles (as many positions as exist, never forced into two sides).
+4. You get a table of **argument × outlet** (✓ = found in that article's text), the arguments each article
+   presented (by position), and every argument with its excerpt and source link.
+
+Cost: Gemini Flash-Lite has a free tier (Google may use free-tier content to improve its products; only
+public news text is sent). On the paid tier, ~10 articles cost around $0.01–0.02.
+Results are cached per article and model, so re-running costs nothing.
 
 ## How it works
 
@@ -24,7 +40,9 @@ Optional NewsAPI: put `NEWSAPI_KEY = "..."` in `.streamlit/secrets.toml` (git-ig
 topic ─► gdelt.py ─────┐
       ─► google_news.py ├─► pipeline.run_search (parallel, dedupe, group by domain) ─► app.py (Streamlit)
       ─► newsapi.py ────┘                                                           └► __main__.py (CLI)
-reader selects same-event articles ─► article_text.py (fetch page on demand) ─► attribution.py (detect)
+reader selects same-event articles ─► article_text.py (fetch page on demand)
+                                    ├► attribution.py (regex quote/attribution detection)
+                                    └► arguments.py + llm.py (Gemini: extract → verify excerpt → group)
 ```
 
 `news_compare/` has no Streamlit imports, so FastAPI or an LLM agent can reuse it as-is.
@@ -55,16 +73,23 @@ pages fail, and the UI says so.
 
 ## Known limitations
 
-- GDELT is often slow or rate-limited. It has a 60 s total budget, then shows an error while the other
+- GDELT is often slow or rate-limited. It has a ~35 s total budget, then shows an error while the other
   sources still return results. Failed searches aren't cached, so searching again retries.
 - Quote detection is English-only regex. Expect false positives ("says" in a hypothetical) and misses
   (reported speech without cue words, quotes under 3 words).
 - Outlet = domain, so `edition.cnn.com` and `cnn.com` count as separate outlets.
 - Google News items carry only the outlet's homepage until the link is resolved.
 
+## Known limitations of argument extraction
+
+- The model can miss arguments or summarise them imperfectly; the verbatim excerpt is the ground truth.
+- The excerpt check proves an argument came *from the article*, not that it is *true*.
+- "Not found" in the table only covers the text we could extract (paywalls, long articles truncated at 20k chars).
+- The `stance` buckets are relative to the search topic; "Other concern" and "Conditional / mixed" exist so
+  nothing is forced into for/against.
+
 ## Next steps (toward the agentic version)
 
-1. LLM framing summary per selected article, grounded only in the extracted text, citing sentences.
-2. Claim extraction with per-claim source URLs (still detection, never verification).
-3. Cross-language search (GDELT is multilingual: untick "English only").
-4. Persist topic pages (SQLite) and refresh on a schedule.
+1. Cross-language search (GDELT is multilingual; Hindi/Tamil editions of Google News).
+2. Auto-suggest which search results are the same event (the reader still confirms).
+3. Persist topic pages (SQLite) and refresh on a schedule.

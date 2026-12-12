@@ -27,6 +27,7 @@ class SearchOptions:
     max_records: int = 100
     exact_phrase: bool = True
     english_only: bool = True
+    region: str = "India"          # Google News edition
 
 
 @dataclass
@@ -80,7 +81,8 @@ def run_search(topic: str, options: SearchOptions | None = None) -> SearchResult
         "gdelt": lambda: gdelt.search(topic, max_records=o.max_records, timespan=_timespan(o.days),
                                       exact_phrase=o.exact_phrase,
                                       language="english" if o.english_only else None),
-        "google_news": lambda: google_news.search(topic, exact_phrase=o.exact_phrase, when=f"{o.days}d"),
+        "google_news": lambda: google_news.search(topic, exact_phrase=o.exact_phrase, when=f"{o.days}d",
+                                                    region=o.region),
         "newsapi": lambda: newsapi.search(topic, days=o.days, page_size=o.max_records,
                                           exact_phrase=o.exact_phrase),
     }

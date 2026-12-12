@@ -81,7 +81,7 @@ def parse_response(payload: dict) -> list[Article]:
 
 def search(topic: str, *, max_records: int = 100, timespan: str = "1w",
            exact_phrase: bool = True, language: str | None = "english",
-           sort: str = "DateDesc", retries: int = 2, budget_s: float = 60.0,
+           sort: str = "DateDesc", retries: int = 1, budget_s: float = 35.0,
            session: requests.Session | None = None) -> list[Article]:
     """budget_s caps the total time spent (including retries) so the UI never hangs for minutes."""
     if not topic.strip():

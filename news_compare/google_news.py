@@ -12,6 +12,8 @@ Observed behaviour (Dec 2026):
 """
 from __future__ import annotations
 
+import threading
+import time
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
@@ -22,6 +24,16 @@ from .models import Article, SourceError, normalize_domain
 
 ENDPOINT = "https://news.google.com/rss/search"
 UA = "Mozilla/5.0 (news-compare personal research tool)"
+
+# Google News "editions": which country's outlets are favoured. The US edition
+# mostly misses Indian outlets on Indian stories, so the region is a setting.
+REGIONS = {
+    "India": ("en-IN", "IN", "IN:en"),
+    "United States": ("en-US", "US", "US:en"),
+    "United Kingdom": ("en-GB", "GB", "GB:en"),
+    "Australia": ("en-AU", "AU", "AU:en"),
+    "Canada": ("en-CA", "CA", "CA:en"),
+}
 
 
 def _parse_time(s: str) -> datetime | None:
@@ -60,8 +72,8 @@ def parse_feed(xml: str | bytes) -> list[Article]:
 
 
 def search(topic: str, *, exact_phrase: bool = True, when: str | None = "7d",
-           hl: str = "en-US", gl: str = "US", ceid: str = "US:en",
-           session: requests.Session | None = None) -> list[Article]:
+           region: str = "India", session: requests.Session | None = None) -> list[Article]:
+    hl, gl, ceid = REGIONS.get(region, REGIONS["India"])
     if not topic.strip():
         raise SourceError("Enter a topic to search.")
     q = topic.strip()
@@ -80,15 +92,35 @@ def search(topic: str, *, exact_phrase: bool = True, when: str | None = "7d",
     return parse_feed(r.content)
 
 
-def resolve_publisher_url(google_url: str) -> str | None:
-    """Best-effort: turn a news.google.com/rss/articles/... link into the publisher URL."""
+_decode_lock = threading.Lock()
+_last_decode = 0.0
+DECODE_SPACING_S = 0.7
+
+
+def resolve_publisher_url(google_url: str, attempts: int = 3) -> str | None:
+    """Best-effort: turn a news.google.com/rss/articles/... link into the publisher URL.
+    Decodes are spaced out and retried, because Google intermittently refuses bursts."""
+    global _last_decode
     if "news.google.com" not in google_url:
         return google_url
     try:
         from googlenewsdecoder import gnewsdecoder
-        r = gnewsdecoder(google_url, interval=None)
-    except Exception:
+    except ImportError:
         return None
-    if isinstance(r, dict) and r.get("success") and str(r.get("decoded_url", "")).startswith("http"):
-        return r["decoded_url"]
+    delay = 2.0
+    for attempt in range(attempts):
+        with _decode_lock:
+            wait = _last_decode + DECODE_SPACING_S - time.monotonic()
+            if wait > 0:
+                time.sleep(wait)
+            _last_decode = time.monotonic()
+        try:
+            r = gnewsdecoder(google_url, interval=None)
+        except Exception:
+            r = None
+        if isinstance(r, dict) and r.get("success") and str(r.get("decoded_url", "")).startswith("http"):
+            return r["decoded_url"]
+        if attempt < attempts - 1:
+            time.sleep(delay)
+            delay *= 2
     return None
