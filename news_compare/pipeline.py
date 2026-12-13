@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime, timezone
 
 from . import gdelt, google_news, newsapi
@@ -22,7 +22,7 @@ RETRIEVAL_NOTE = (
 
 @dataclass
 class SearchOptions:
-    sources: tuple[str, ...] = ("gdelt", "google_news")
+    sources: tuple[str, ...] = ("google_news",)  # GDELT is opt-in: slow and often rate-limited
     days: int = 7
     max_records: int = 100
     exact_phrase: bool = True
@@ -37,6 +37,7 @@ class SearchResult:
     articles: list[Article]
     counts: dict[str, int] = field(default_factory=dict)
     errors: dict[str, str] = field(default_factory=dict)
+    notes: list[str] = field(default_factory=list)   # things the reader should know about this search
     retrieved_at: datetime = field(default_factory=lambda: datetime.now(timezone.utc))
 
     @property
@@ -73,8 +74,26 @@ def _timespan(days: int) -> str:
     return f"{days}d"
 
 
+MIN_EXACT_RESULTS = 5
+
+
 def run_search(topic: str, options: SearchOptions | None = None) -> SearchResult:
+    """Search all chosen sources. If an exact-phrase search finds almost nothing (common for long,
+    sentence-like topics), retry once with all words in any order and say so in `notes`."""
     o = options or SearchOptions()
+    res = _run_once(topic, o)
+    if o.exact_phrase and " " in topic.strip() and len(res.articles) < MIN_EXACT_RESULTS:
+        loose = _run_once(topic, replace(o, exact_phrase=False))
+        if len(loose.articles) > len(res.articles):
+            loose.options = o
+            loose.notes.append(
+                f"Only {len(res.articles)} result(s) contained the exact phrase “{topic.strip()}”, so these "
+                "results match all the words in any order. They may include less relevant articles.")
+            return loose
+    return res
+
+
+def _run_once(topic: str, o: SearchOptions) -> SearchResult:
     collected: list[Article] = []
     counts, errors = {}, {}
     calls = {

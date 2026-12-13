@@ -178,3 +178,32 @@ def test_highlight_escapes_html():
 
 def test_disclaimer_says_not_verification():
     assert "not verification" in attribution.DISCLAIMER
+
+
+# ---------- exact-phrase fallback ----------
+def test_exact_phrase_falls_back_to_all_words(monkeypatch):
+    from news_compare import pipeline
+    from news_compare.pipeline import SearchResult
+
+    def fake_once(topic, o):
+        n = 0 if o.exact_phrase else 7
+        return SearchResult(topic=topic, options=o,
+                            articles=[_a(f"https://x{i}.com/a", f"x{i}.com") for i in range(n)])
+    monkeypatch.setattr(pipeline, "_run_once", fake_once)
+    r = pipeline.run_search("climate change policy debate in parliament", SearchOptions())
+    assert len(r.articles) == 7 and r.notes and "any order" in r.notes[0]
+    assert r.options.exact_phrase is True  # reports what the reader asked for
+
+
+def test_no_fallback_when_exact_has_enough(monkeypatch):
+    from news_compare import pipeline
+    from news_compare.pipeline import SearchResult
+    calls = []
+
+    def fake_once(topic, o):
+        calls.append(o.exact_phrase)
+        return SearchResult(topic=topic, options=o,
+                            articles=[_a(f"https://x{i}.com/a", f"x{i}.com") for i in range(20)])
+    monkeypatch.setattr(pipeline, "_run_once", fake_once)
+    r = pipeline.run_search("delimitation bill", SearchOptions())
+    assert calls == [True] and not r.notes

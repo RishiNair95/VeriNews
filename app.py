@@ -15,7 +15,7 @@ import streamlit as st
 
 from news_compare import arguments as argmod
 from news_compare import attribution, llm, newsapi
-from news_compare.article_text import fetch_text
+from news_compare.article_text import ArticleText, fetch_text
 from news_compare.google_news import REGIONS
 from news_compare.models import Article
 from news_compare.pipeline import SOURCE_LABELS, SearchOptions, run_search, retrieval_note
@@ -35,6 +35,8 @@ ss.setdefault("selected", {})      # url -> Article
 ss.setdefault("texts", {})         # url -> ArticleText
 ss.setdefault("result", None)
 ss.setdefault("args_result", None)
+ss.setdefault("manual_texts", {})  # url -> text the reader pasted for a blocked article
+ss.setdefault("proposition", "")
 
 
 def key_for(url: str) -> str:
@@ -94,7 +96,7 @@ def cached_text(url: str):
 def fetch_texts(articles: list[Article]) -> None:
     """Fetch missing article texts in parallel (plain dict cache: safe to fill from worker threads)."""
     c = _text_cache()
-    todo = [a.url for a in articles if a.url not in c]
+    todo = [a.url for a in articles if a.url not in c and a.url not in ss.manual_texts]
     fresh = {}
     if todo:
         with ThreadPoolExecutor(max_workers=6) as pool:
@@ -103,11 +105,16 @@ def fetch_texts(articles: list[Article]) -> None:
                 if not t.error:  # failures aren't cached, so pressing the button again retries them
                     c[url] = t
     for a in articles:
-        ss.texts[a.url] = c.get(a.url) or fresh[a.url]
+        if a.url in ss.manual_texts:  # reader-pasted text wins over a failed fetch
+            ss.texts[a.url] = ArticleText(a.url, "text pasted by you", ss.manual_texts[a.url])
+        else:
+            ss.texts[a.url] = c.get(a.url) or fresh[a.url]
 
 
-def run_argument_analysis(sel: list[Article], topic: str, client) -> dict:
+def run_argument_analysis(sel: list[Article], topic: str, client, proposition: str = "") -> dict:
     fetch_texts(sel)
+    if not proposition.strip():
+        proposition = argmod.suggest_proposition(client, topic, [a.title for a in sel])
     cache = _llm_cache()
     per_article: dict[str, argmod.ArticleArguments] = {}
     jobs = []
@@ -116,7 +123,7 @@ def run_argument_analysis(sel: list[Article], topic: str, client) -> dict:
         if t.error or not t.text:
             per_article[a.url] = argmod.ArticleArguments(a.url, a.outlet_label, error=t.error)
             continue
-        k = (client.model, topic.lower(), a.url, hashlib.sha1(t.text.encode()).hexdigest())
+        k = (client.model, proposition.lower(), a.url, hashlib.sha1(t.text.encode()).hexdigest())
         if k in cache:
             per_article[a.url] = cache[k]
         else:
@@ -125,7 +132,8 @@ def run_argument_analysis(sel: list[Article], topic: str, client) -> dict:
     def work(job):
         k, a, text = job
         return k, a.url, argmod.extract_arguments(client, topic=topic, article_url=a.url,
-                                                  outlet=a.outlet_label, headline=a.title, text=text)
+                                                  outlet=a.outlet_label, headline=a.title, text=text,
+                                                  proposition=proposition)
     if jobs:
         # 3 at a time: free-tier LLM limits are per minute, and the client retries on 429.
         with ThreadPoolExecutor(max_workers=3) as pool:
@@ -134,58 +142,67 @@ def run_argument_analysis(sel: list[Article], topic: str, client) -> dict:
                 if not r.error:
                     cache[k] = r
     all_args = [x for a in sel for x in per_article[a.url].arguments]
-    groups, gerr = argmod.group_arguments(client, topic, all_args)
-    return {"urls": [a.url for a in sel], "topic": topic, "model": client.model,
+    groups, gerr = argmod.group_arguments(client, topic, all_args, proposition=proposition)
+    return {"urls": [a.url for a in sel], "topic": topic, "proposition": proposition, "model": client.model,
             "per_article": per_article, "groups": groups, "group_error": gerr,
             "at": datetime.now(timezone.utc)}
 
 
-# ---------------- Sidebar: search ----------------
-with st.sidebar:
-    st.header("Search")
-    with st.form("search"):
-        topic = st.text_input("Topic or event", value="delimitation bill")
-        exact = st.checkbox("Exact phrase", value=True,
-                            help="Wraps multi-word topics in quotes. Unticked = all words, any order.")
-        days = st.slider("Look back (days)", 1, 90, 7, help="GDELT covers ~the last 3 months.")
-        max_records = st.slider("Max GDELT records", 10, 250, 100, step=10)
-        english = st.checkbox("English-language sources only", value=True)
-        region = st.selectbox("Google News edition", list(REGIONS), index=0,
-                              help="Which country's outlets Google News favours.")
-        st.markdown("**Sources**")
-        use_gdelt = st.checkbox(SOURCE_LABELS["gdelt"], value=True)
-        use_gn = st.checkbox(SOURCE_LABELS["google_news"], value=True)
-        has_key = bool(newsapi.api_key())
-        use_newsapi = st.checkbox(SOURCE_LABELS["newsapi"], value=has_key, disabled=not has_key,
-                                  help=None if has_key else "Set NEWSAPI_KEY to enable.")
-        submitted = st.form_submit_button("Search", type="primary", use_container_width=True)
+# ---------------- Header + search (main page, so it's visible on any screen size) ----------------
+st.title("📰 News Compare")
+st.caption("See how different outlets covered the same story, side by side. The tool finds and organizes "
+           "coverage. Deciding what's emphasized or left out is up to you. It doesn't rank outlets or score bias.")
 
-    st.divider()
+with st.form("search"):
+    c_topic, c_btn = st.columns([5, 1], vertical_alignment="bottom")
+    topic = c_topic.text_input("Topic or event", value="delimitation bill",
+                               placeholder="e.g. delimitation bill, RBI repo rate, Gaza ceasefire")
+    submitted = c_btn.form_submit_button("Search", type="primary", use_container_width=True)
+    with st.expander("Search options"):
+        o1, o2 = st.columns(2)
+        region = o1.selectbox("Google News edition", list(REGIONS), index=0,
+                              help="Which country's outlets Google News favours.")
+        days = o2.slider("Look back (days)", 1, 90, 7)
+        exact = o1.checkbox("Exact phrase", value=True,
+                            help="Match the topic as a phrase. If that finds almost nothing, the app "
+                                 "automatically retries with all words in any order.")
+        english = o2.checkbox("English-language sources only", value=True)
+        st.markdown("**Sources**")
+        s1, s2, s3 = st.columns(3)
+        use_gn = s1.checkbox(SOURCE_LABELS["google_news"], value=True)
+        use_gdelt = s2.checkbox(SOURCE_LABELS["gdelt"], value=False,
+                                help="Off by default: slow (15-35 s) and often rate-limited. "
+                                     "Tick it for wider, multilingual coverage.")
+        has_key = bool(newsapi.api_key())
+        use_newsapi = s3.checkbox(SOURCE_LABELS["newsapi"], value=has_key, disabled=not has_key,
+                                  help=None if has_key else "Set NEWSAPI_KEY to enable.")
+        max_records = st.slider("Max GDELT records", 10, 250, 100, step=10, disabled=False)
+
+with st.sidebar:
     st.markdown(f"**Comparison set:** {len(ss.selected)} article(s)")
     if ss.selected and st.button("Clear comparison set", use_container_width=True):
         for url in list(ss.selected):
             ss.pop(f"sel_{key_for(url)}", None)
         ss.selected = {}
+        ss.args_result = None
         st.rerun()
 
 if submitted:
     sources = tuple(s for s, on in [("gdelt", use_gdelt), ("google_news", use_gn), ("newsapi", use_newsapi)] if on)
     if not topic.strip():
-        st.sidebar.error("Enter a topic.")
+        st.error("Enter a topic.")
     elif not sources:
-        st.sidebar.error("Pick at least one source.")
+        st.error("Pick at least one source under **Search options**.")
     else:
-        with st.spinner("Querying sources in parallel. GDELT is slow and rate-limited, so this can take up to ~35 s…"):
+        msg = ("Searching… (GDELT is slow and rate-limited, so this can take up to ~35 s)" if use_gdelt
+               else "Searching…")
+        with st.spinner(msg):
             ss.result = cached_search(topic.strip(), sources, days, max_records, exact, english, region)
-
-# ---------------- Header ----------------
-st.title("📰 News Compare")
-st.caption("See how different outlets covered the same story, side by side. The tool finds and organizes "
-           "coverage. Deciding what's emphasized or left out is up to you. It doesn't rank outlets or score bias.")
 
 res = ss.result
 if res is None:
-    st.info("Enter a topic in the sidebar and press **Search**.")
+    st.info("Type a topic above and press **Search**. Then tick the articles about one event and open "
+            "**Arguments across outlets** to see which outlet carried which argument.")
     st.stop()
 
 # ---------------- Search status ----------------
@@ -198,6 +215,14 @@ for c, src in zip(cols, res.options.sources):
 cols[-1].metric("Outlets found", len(res.by_outlet))
 st.caption(f"Search: “{res.topic}” · last {res.options.days} day(s) · retrieved "
            f"{res.retrieved_at.strftime('%Y-%m-%d %H:%M UTC')}")
+for note in res.notes:
+    st.warning(note)
+if 0 < len(res.articles) < 10:
+    st.caption(f"Only {len(res.articles)} article(s) found. For more, try a longer look-back, a shorter or "
+               "more common wording of the topic, or untick **Exact phrase**.")
+elif not res.articles and not res.errors:
+    st.warning("No articles found. Try a shorter topic, different wording, a longer look-back, or another "
+               "Google News edition.")
 st.info("**Retrieval limits.** " + retrieval_note(res.options))
 
 tab_results, tab_args, tab_compare, tab_outlets = st.tabs(
@@ -229,13 +254,15 @@ with tab_results:
             for a in arts:
                 k = f"sel_{key_for(a.url)}"
                 ss.setdefault(k, a.url in ss.selected)
-                c1, c2 = st.columns([0.06, 0.94])
-                c1.checkbox("select", key=k, on_change=on_toggle, args=(a, k), label_visibility="collapsed")
-                redirect = " ↪ via Google News" if a.url_is_redirect else ""
-                c2.markdown(f"[{html.escape(a.title or '(no headline)')}]({a.url}){redirect}  \n"
-                            f"<small>{fmt_time(a)} · source: {SOURCE_LABELS[a.source_api]}"
-                            f"{' · ' + a.language if a.language else ''}"
-                            f"{' · ' + a.country if a.country else ''}</small>",
+                # Headline is the checkbox label (works on narrow screens); link and details below it.
+                label = (a.title or "(no headline)").replace("[", "(").replace("]", ")")
+                st.checkbox(label, key=k, on_change=on_toggle, args=(a, k))
+                redirect = " (via Google News)" if a.url_is_redirect else ""
+                st.markdown(f"<div style='margin:-0.6rem 0 0.9rem 1.8rem'><small>"
+                            f"<a href='{html.escape(a.url, quote=True)}' target='_blank'>Open article</a>{redirect}"
+                            f" · {fmt_time(a)} · {SOURCE_LABELS[a.source_api]}"
+                            f"{' · ' + html.escape(a.language) if a.language else ''}"
+                            f"{' · ' + html.escape(a.country) if a.country else ''}</small></div>",
                             unsafe_allow_html=True)
     if shown == 0:
         st.warning("No articles match." if flt else "No articles found in this search.")
@@ -266,11 +293,16 @@ with tab_args:
                    "https://aistudio.google.com/apikey, then add `GEMINI_API_KEY = \"...\"` to "
                    "`.streamlit/secrets.toml` in the project folder and restart the app.")
     else:
+        st.text_input(
+            "For or against what?", key="proposition",
+            placeholder="Leave empty to detect it from the headlines, e.g. “the Delimitation Bill”",
+            help="Positions (in favour / against) are relative to this. A broad topic like 'RBI repo rate' "
+                 "has no sides; a specific proposal like 'the RBI's December rate hike' does.")
         c1, c2 = st.columns([1, 2])
         if c1.button(f"Find arguments in {len(sel)} selected article(s)", type="primary"):
-            with st.spinner("Fetching article texts and asking the model (about 5-20 s per article; "
+            with st.spinner("Fetching article texts and asking the model (a few seconds per article; "
                             "cached afterwards)…"):
-                ss.args_result = run_argument_analysis(sel, res.topic, client)
+                ss.args_result = run_argument_analysis(sel, res.topic, client, ss.proposition)
         c2.caption(f"Model: `{client.model}`. Article text is sent to Google's Gemini API.")
 
     ar = ss.args_result
@@ -286,16 +318,36 @@ with tab_args:
         dropped = sum(per[a.url].dropped_ungrounded for a in ok_arts)
 
         st.markdown(f"**Analysed {len(ok_arts)} of {len(arts)} article(s): {n_args} argument(s) "
-                    f"in {len(groups)} group(s).**")
+                    f"in {len(groups)} group(s).**  \nPositions are relative to: "
+                    f"**{html.escape(ar.get('proposition') or ar['topic'])}**"
+                    + ("" if ss.proposition else " (detected from the headlines; edit it above and run again "
+                                                 "if it's wrong)"), unsafe_allow_html=True)
         if dropped:
             st.caption(f"{dropped} item(s) the model returned were discarded because their quoted excerpt "
                        "could not be found in the article text.")
         if ar["group_error"]:
             st.warning(ar["group_error"])
         if bad_arts:
-            with st.expander(f"{len(bad_arts)} article(s) could not be analysed (left out of the table)"):
+            with st.expander(f"{len(bad_arts)} article(s) could not be analysed (left out of the table)",
+                             expanded=True):
+                st.caption("Some sites block automated reading or are paywalled. You can open the article "
+                           "in your browser, copy its text, paste it here and run again. The same excerpt "
+                           "check applies to pasted text.")
                 for a in bad_arts:
-                    st.markdown(f"- [{a.outlet_label}: {a.title}]({a.url}): {per[a.url].error}")
+                    st.markdown(f"**[{html.escape(a.outlet_label)}: {html.escape(a.title)}]({a.url})**  \n"
+                                f"<small>{html.escape(per[a.url].error or '')}</small>", unsafe_allow_html=True)
+                    pasted = st.text_area("Paste article text", key=f"paste_{key_for(a.url)}", height=100,
+                                          label_visibility="collapsed",
+                                          placeholder="Paste the article text here (at least a few paragraphs)…")
+                    if st.button("Use pasted text", key=f"usepaste_{key_for(a.url)}"):
+                        if len(pasted.strip()) < 200:
+                            st.error("That's too short to be an article. Paste the full text.")
+                        else:
+                            ss.manual_texts[a.url] = pasted.strip()
+                            with st.spinner("Analysing pasted text…"):
+                                ss.args_result = run_argument_analysis(arts, ar["topic"], client,
+                                                                       ar.get("proposition", ""))
+                            st.rerun()
 
         if groups:
             cols_map = outlet_columns(ok_arts)
@@ -348,6 +400,7 @@ with tab_args:
         st.warning(argmod.DISCLAIMER, icon="⚠️")
         export = {
             "generated_at": ar["at"].isoformat(), "topic": ar["topic"], "model": ar["model"],
+            "positions_relative_to": ar.get("proposition"),
             "note": argmod.DISCLAIMER.replace("**", ""),
             "articles": [{**a.to_dict(), "publisher_url": getattr(ss.texts.get(a.url), "final_url", None),
                           "analysis_error": per[a.url].error if a.url in per else None,

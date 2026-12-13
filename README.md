@@ -21,13 +21,20 @@ Keys are sent in request headers, never in URLs.
 
 ## Main workflow: arguments across outlets
 
-1. Search a topic (e.g. *delimitation bill*). Pick the **Google News edition** (default India).
+1. Search a topic (e.g. *delimitation bill*) on the main page. **Search options** has the Google News
+   edition (default India), look-back window and sources. GDELT is off by default (slow, often
+   rate-limited). If an exact-phrase search finds almost nothing, the app retries with all words and says so.
 2. In **Results by outlet**, tick articles about the **same event**.
-3. In **Arguments across outlets**, press *Find arguments*. For each article the tool:
+3. In **Arguments across outlets**, optionally say **what people are for or against** (e.g. *the RBI's
+   December rate hike*). Leave it empty and the app detects it from the headlines and shows it.
+   Positions are always relative to this, because a broad topic has no sides.
+4. Press *Find arguments*. For each article the tool:
    fetches the text → asks Gemini to list the arguments, each with a **verbatim excerpt** →
    **checks in code that the excerpt really appears in the text** (anything else is dropped and counted) →
    groups equivalent arguments across articles (as many positions as exist, never forced into two sides).
-4. You get a table of **argument × outlet** (✓ = found in that article's text), the arguments each article
+5. Blocked or paywalled article? Open it in your browser, copy the text, and paste it into the app.
+   The same excerpt check applies.
+6. You get a table of **argument × outlet** (✓ = found in that article's text), the arguments each article
    presented (by position), and every argument with its excerpt and source link.
 
 Cost: Gemini Flash-Lite has a free tier (Google may use free-tier content to improve its products; only
@@ -79,6 +86,16 @@ pages fail, and the UI says so.
   (reported speech without cue words, quotes under 3 words).
 - Outlet = domain, so `edition.cnn.com` and `cnn.com` count as separate outlets.
 - Google News items carry only the outlet's homepage until the link is resolved.
+
+## Live smoke test
+
+`.venv\Scripts\python scripts\smoke_search.py` runs the search over 15 kinds of topics (Indian
+policy, business, international, single words, long sentences, nonsense, blank) and flags crashes,
+empty results, missing fields and low headline relevance.
+
+Results on 12 Dec 2026: every real topic returned results in about 1–3 s; ~78% of articles from 60 different
+outlets were readable automatically (the rest are blocked/paywalled → paste fallback); Gemini
+extraction ran on 12 articles across 3 topics with 0 errors and 4% of items dropped by the excerpt check.
 
 ## Known limitations of argument extraction
 

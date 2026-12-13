@@ -152,22 +152,53 @@ def is_grounded(evidence: str, text: str) -> bool:
 
 
 # ---------------- step 1: extraction ----------------
+PROPOSITION_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {"proposition": {"type": "STRING"}},
+    "required": ["proposition"],
+}
+
+
+def suggest_proposition(client: LLMClient, topic: str, headlines: list[str]) -> str:
+    """Name the specific thing people are for or against, e.g. 'the Delimitation Bill' or
+    'the RBI's December repo rate hike'. Positions are only meaningful relative to this.
+    Falls back to the topic itself on any failure."""
+    listing = "\n".join(f"- {h}" for h in headlines[:20] if h)
+    prompt = (
+        f"Search topic: {topic}\nHeadlines of articles about one news event:\n{listing}\n\n"
+        "Name, in at most 12 words, the specific proposal, decision, policy or action that people in "
+        "these articles would be FOR or AGAINST (for example 'the Delimitation Bill', 'the RBI's "
+        "December repo rate hike', 'the Gaza ceasefire agreement'). Use neutral wording. Do not "
+        "include 'for or against'. Use only what the headlines say."
+    )
+    try:
+        out = client.generate_json(prompt, PROPOSITION_SCHEMA, system=SYSTEM)
+        prop = str(out.get("proposition", "")).strip().strip(".") if isinstance(out, dict) else ""
+    except LLMError:
+        prop = ""
+    return prop[:150] or topic
+
+
 def extract_arguments(client: LLMClient, *, topic: str, article_url: str, outlet: str,
-                      headline: str, text: str) -> ArticleArguments:
+                      headline: str, text: str, proposition: str | None = None) -> ArticleArguments:
     res = ArticleArguments(article_url=article_url, outlet=outlet)
     body = text
     if len(body) > MAX_TEXT_CHARS:
         body, res.truncated = body[:MAX_TEXT_CHARS], True
+    prop = (proposition or topic).strip()
     prompt = (
         f"Topic: {topic}\n"
+        f"Positions are relative to: {prop}\n"
         f"Headline: {headline}\n\n"
-        "List every distinct argument this article presents for, against, or about the topic: "
+        f"List every distinct argument this article presents for, against, or about {prop}: "
         "reasons someone gives to support it, oppose it, support it with conditions, or other "
         "concerns raised. Include arguments the article attributes to people or groups, and "
         "arguments made in the article's own voice.\n"
         "For each argument:\n"
         "- claim: one neutral sentence summarising the argument (no judgement of whether it is right)\n"
-        "- stance: its position relative to the topic\n"
+        f"- stance: 'supports' = in favour of {prop}; 'opposes' = against {prop}; "
+        "'conditional_or_mixed' = in favour only with changes or conditions; 'other_concern' = a "
+        f"relevant concern or point that is neither for nor against {prop}; 'context_only' = no argument\n"
         "- voice: 'attributed' if a person, party or group is cited as making it; 'article' if the "
         "outlet states it in its own voice\n"
         "- attributed_to: who makes it (name and role/party), or '' if voice is 'article'\n"
@@ -206,8 +237,8 @@ def extract_arguments(client: LLMClient, *, topic: str, article_url: str, outlet
 
 
 # ---------------- step 2: grouping across articles ----------------
-def group_arguments(client: LLMClient | None, topic: str,
-                    args: list[ExtractedArgument]) -> tuple[list[ArgumentGroup], str | None]:
+def group_arguments(client: LLMClient | None, topic: str, args: list[ExtractedArgument],
+                    proposition: str | None = None) -> tuple[list[ArgumentGroup], str | None]:
     """Cluster equivalent arguments. Returns (groups, error). On LLM failure, falls back to
     one group per argument so nothing is lost."""
     if not args:
@@ -218,7 +249,7 @@ def group_arguments(client: LLMClient | None, topic: str,
         return fallback, None
     listing = "\n".join(f"{a.id} | {a.stance} | {a.claim}" for a in args)
     prompt = (
-        f"Topic: {topic}\n\n"
+        f"Topic: {topic}\nPositions are relative to: {(proposition or topic).strip()}\n\n"
         "Below are arguments extracted from different news articles (id | stance | claim). "
         "Group arguments that make essentially the same point, even if worded differently. "
         "Do not merge arguments that make different points, even if they share a stance. "

@@ -185,3 +185,20 @@ def test_gemini_blocked_or_bad_json():
     bad = R(200, {"candidates": [{"content": {"parts": [{"text": "not json"}]}}]})
     with pytest.raises(LLMError, match="valid JSON"):
         GeminiClient("k", session=S(bad)).generate_json("p", {})
+
+
+# ---------- proposition (what "for/against" refers to) ----------
+def test_suggest_proposition_and_fallback():
+    llm = FakeLLM({"proposition": "the RBI's December repo rate hike."})
+    assert A.suggest_proposition(llm, "RBI repo rate", ["RBI hikes repo rate by 25 bps"]) == \
+        "the RBI's December repo rate hike"
+    assert A.suggest_proposition(FakeLLM(LLMError("x")), "RBI repo rate", ["h"]) == "RBI repo rate"
+    assert A.suggest_proposition(FakeLLM({"proposition": ""}), "topic", ["h"]) == "topic"
+
+
+def test_extraction_prompt_uses_proposition():
+    llm = FakeLLM({"arguments": []})
+    A.extract_arguments(llm, topic="RBI repo rate", article_url="u", outlet="o", headline="h",
+                        text=TEXT, proposition="the RBI's December rate hike")
+    assert "Positions are relative to: the RBI's December rate hike" in llm.prompts[0]
+    assert "in favour of the RBI's December rate hike" in llm.prompts[0]

@@ -14,7 +14,7 @@ def main() -> int:
     p.add_argument("topic")
     p.add_argument("--days", type=int, default=7)
     p.add_argument("--max-records", type=int, default=100)
-    p.add_argument("--sources", default="gdelt,google_news")
+    p.add_argument("--sources", default="google_news", help="comma list: google_news,gdelt,newsapi")
     p.add_argument("--any-words", action="store_true", help="don't treat the topic as an exact phrase")
     p.add_argument("--all-languages", action="store_true")
     p.add_argument("--json", action="store_true")
