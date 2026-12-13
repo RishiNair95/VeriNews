@@ -19,9 +19,18 @@ Keys: copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` (git-i
 `GEMINI_API_KEY` (free key at https://aistudio.google.com/apikey) and optionally `NEWSAPI_KEY`.
 Keys are sent in request headers, never in URLs.
 
-## Two pages
+## Pages
 
-- **News feed** (start page): like Google News. With the search box empty, it shows top headlines for an
+- **Balanced news** (start page): each story's coverage in **From the Left / From the Center / From the
+  Right** columns, with a coverage bar and a "Missing a side" filter. Headline stories (Google's ~5-article
+  clusters) are widened with a search on the lead headline, so each side has more to show. A side with
+  nothing shows "Not found in this search".
+- **Outlet labels**: the Left / Lean Left / Center / Lean Right / Right / Unrated label for each outlet,
+  stored in `data/outlet_leans.json`. The first time an outlet appears, Gemini drafts a label and a
+  one-line reason. Drafts are marked *draft* everywhere until you approve or change them here. Labels
+  describe **outlets, not articles**, and left/right is judged within the outlet's own country. Drafts
+  can vary between runs and be wrong for regional outlets, which is why review matters.
+- **News feed**: like Google News. With the search box empty, it shows top headlines for an
   edition, with section tabs (India, World, Business, …). Each story is **Google News' own cluster**: a
   lead article plus coverage from other outlets. Type a topic to see **every article on it** (up to
   Google's 100), grouped into stories by similar headlines, or switch to **All articles**. Every item

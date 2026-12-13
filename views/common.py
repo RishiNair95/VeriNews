@@ -55,6 +55,47 @@ def cached_top_stories(region: str, section: str) -> list[storymod.Story]:
     return storymod.top_stories(region, section)
 
 
+EXPAND_TTL_S = 600
+
+
+@st.cache_resource
+def _expand_cache() -> dict:
+    return {}
+
+
+def expand_stories(stories: list[storymod.Story], region: str) -> list[storymod.Story]:
+    """Widen Google's ~5-article headline clusters with a search on each lead headline, in parallel.
+    Plain-dict cache (safe to read from worker threads), 10 min per story."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    from news_compare.balance import expand_story
+
+    cache, now = _expand_cache(), datetime.now(timezone.utc)
+
+    def one(s: storymod.Story) -> storymod.Story:
+        k = (s.lead.url, region)
+        hit = cache.get(k)
+        if hit and (now - hit[0]).total_seconds() < EXPAND_TTL_S:
+            return hit[1]
+        out = expand_story(s, region)
+        cache[k] = (now, out)
+        return out
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        return list(pool.map(one, stories))
+
+
+def story_result(story: storymod.Story, search: SearchResult | None, region: str) -> SearchResult:
+    """What the Compare page shows for a story picked on the feed or balanced page."""
+    if search is not None:  # topic search: keep the whole search, select the story
+        return search
+    return SearchResult(
+        topic=story.lead.title, articles=list(story.articles), counts={"google_news": len(story.articles)},
+        options=SearchOptions(sources=("google_news",), days=3, region=region),
+        notes=["These articles are one headline story (Google News' grouping plus a search on its headline), "
+               "not a topic search. Search the topic above for wider coverage."])
+
+
 def set_comparison(articles: list[Article], result: SearchResult, story_title: str) -> None:
     """Replace the comparison set (used by 'Compare this story' on the feed)."""
     ss = st.session_state

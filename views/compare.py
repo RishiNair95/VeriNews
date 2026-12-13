@@ -102,7 +102,7 @@ def run_argument_analysis(sel: list[Article], topic: str, client, proposition: s
 
 
 # ---------------- Header + search (main page, so it's visible on any screen size) ----------------
-st.title("⚖️ Compare coverage")
+st.title("🔍 Compare coverage")
 st.caption("See how different outlets covered the same story, side by side. The tool finds and organizes "
            "coverage. Deciding what's emphasized or left out is up to you. It doesn't rank outlets or score bias.")
 

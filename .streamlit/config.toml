@@ -4,6 +4,10 @@ toolbarMode = "viewer"     # hide developer menu / Deploy button
 [browser]
 gatherUsageStats = false
 
-[theme]
-base = "light"
+# Light and dark themes. The "Dark mode" switch at the top right picks one (saved in the browser);
+# with no choice saved, the app follows the device's setting.
+[theme.light]
 primaryColor = "#1f6feb"
+
+[theme.dark]
+primaryColor = "#4c8dff"

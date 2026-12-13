@@ -45,6 +45,7 @@ class Story:
     articles: list[Article]          # lead article first
     grouped_by: str = "google"       # "google" | "headlines"
     rank: int = 0                    # position in the feed (0 = first)
+    added: int = 0                   # articles added by a wider headline search (balance.expand_story)
 
     @property
     def lead(self) -> Article:

@@ -1,0 +1,1571 @@
+{
+  "note": "Outlet lean labels for VeriNews. Edit in the app (Outlet labels page) or here. lean: left|lean_left|center|lean_right|right|unknown; status: draft|approved.",
+  "outlets": {
+    "abc news & headlines – australian broadcasting corporation": {
+      "name": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The public broadcaster is mandated by law to provide balanced and impartial news coverage.",
+      "country": "Australia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "al jazeera": {
+      "name": "Al Jazeera",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "Widely cited media-bias assessments place its English service slightly left of centre.",
+      "country": "Qatar",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "anadolu ajansı": {
+      "name": "Anadolu Ajansı",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Turkey",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "ap news": {
+      "name": "AP News",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is widely recognized for its commitment to objective, non-partisan news reporting.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "banglanews24": {
+      "name": "Banglanews24",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "The editorial lean of this outlet is not widely documented or assessed by major media monitors.",
+      "country": "Bangladesh",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "bar and bench": {
+      "name": "Bar and Bench",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Specialist outlet without an established political lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "bbc": {
+      "name": "BBC",
+      "lean": "center",
+      "status": "approved",
+      "reason": "Widely cited media-bias assessments categorize the outlet as having a neutral editorial stance.",
+      "country": "United Kingdom",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "bcci": {
+      "name": "BCCI",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a sports governing body rather than a news outlet.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "beritajejaring.co.id": {
+      "name": "BeritaJejaring.co.id",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "The outlet is a local news site with insufficient information to determine a consistent editorial lean.",
+      "country": "Indonesia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "bhaskar english": {
+      "name": "Bhaskar English",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet provides general news reporting and maintains a neutral editorial position.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "bsinews.id": {
+      "name": "bsinews.id",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "The site primarily functions as a university-affiliated news portal with limited political editorializing.",
+      "country": "Indonesia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "business standard": {
+      "name": "Business Standard",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet focuses on economic and financial reporting with a neutral political tone.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "business today": {
+      "name": "Business Today",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The publication focuses on business and economic reporting with a neutral editorial stance.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "china daily global edition": {
+      "name": "China Daily Global Edition",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "cnbc": {
+      "name": "CNBC",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet focuses primarily on business and financial news with a generally neutral political stance.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "cnbc tv18": {
+      "name": "CNBC TV18",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet focuses primarily on business and financial news with a neutral political stance.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "cnn": {
+      "name": "CNN",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "The outlet is frequently cited by media bias analysts for having a left-leaning editorial perspective.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "curly tales": {
+      "name": "Curly Tales",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a lifestyle and travel publication rather than a political news outlet.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "cwibc.co.id": {
+      "name": "cwibc.co.id",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a specialized business or trade-related site rather than a general news outlet.",
+      "country": "Indonesia",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "daijiworld": {
+      "name": "Daijiworld",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "daily excelsior": {
+      "name": "Daily Excelsior",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The newspaper is generally considered to provide balanced reporting on regional issues.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "daily mirror - sri lanka": {
+      "name": "Daily Mirror - Sri Lanka",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "Sri Lanka",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "daily thanthi": {
+      "name": "Daily Thanthi",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a widely circulated regional newspaper known for maintaining a neutral reporting style.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "daily times of bangladesh": {
+      "name": "Daily Times Of Bangladesh",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "The outlet lacks sufficient independent media bias assessments to determine an editorial lean.",
+      "country": "Bangladesh",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "dailyhunt": {
+      "name": "Dailyhunt",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a news aggregator platform that hosts content from various sources rather than producing its own editorial content.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "dainik jagran mp cg": {
+      "name": "Dainik Jagran MP CG",
+      "lean": "lean_right",
+      "status": "approved",
+      "reason": "The publication is generally considered to have a nationalist editorial stance.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "dawn": {
+      "name": "Dawn",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "Pakistan's leading liberal-leaning English daily.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "dd news": {
+      "name": "DD News",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "deccan chronicle": {
+      "name": "Deccan Chronicle",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet generally maintains a neutral and mainstream editorial stance.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "deccan herald": {
+      "name": "Deccan Herald",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The newspaper is generally regarded as maintaining a balanced and independent editorial perspective.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "dinamani": {
+      "name": "Dinamani",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is a mainstream regional newspaper that maintains a generally neutral editorial stance.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "diplomacy and law": {
+      "name": "Diplomacy and Law",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a specialized publication focused on legal and diplomatic analysis rather than general political news.",
+      "country": "Global",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "dt next": {
+      "name": "DT Next",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "dw.com": {
+      "name": "DW.com",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is a public broadcaster known for its objective and independent international reporting.",
+      "country": "Germany",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "dynamite news": {
+      "name": "Dynamite News",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "et bfsi": {
+      "name": "ET BFSI",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a specialized industry publication focused on banking and financial services.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "et government": {
+      "name": "ET Government",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a specialized vertical focused on government policy and administration rather than general political commentary.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "et now": {
+      "name": "ET Now",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet focuses on business and market news with a neutral editorial stance.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "etv bharat": {
+      "name": "ETV Bharat",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet provides regional news coverage across India with a neutral editorial stance.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "firstpost": {
+      "name": "Firstpost",
+      "lean": "lean_right",
+      "status": "approved",
+      "reason": "The outlet is widely recognized for its right-leaning editorial commentary and opinion pieces.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "flipitmoney": {
+      "name": "FlipItMoney",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a financial news aggregator and toolset rather than a primary news outlet.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "forbes": {
+      "name": "Forbes",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet focuses on business and finance with a generally neutral political stance.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "fortune india": {
+      "name": "Fortune India",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet focuses on business and economic news with a neutral political stance.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "france 24": {
+      "name": "France 24",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a state-funded international broadcaster that maintains a neutral editorial standard.",
+      "country": "France",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "free press journal": {
+      "name": "Free Press Journal",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet maintains a traditional journalistic approach with a focus on objective reporting.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "frontline magazine": {
+      "name": "Frontline Magazine",
+      "lean": "left",
+      "status": "approved",
+      "reason": "The magazine is known for its consistent focus on social justice and progressive political commentary.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "goodreturns": {
+      "name": "Goodreturns",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a financial information and personal finance portal rather than a political news outlet.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "greater kashmir": {
+      "name": "Greater Kashmir",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Lean contested, and its editorial line has shifted since 2019.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "gsmarena.com": {
+      "name": "GSMArena.com",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a technology news site focused on mobile phone specifications and reviews.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "hindustan times": {
+      "name": "Hindustan Times",
+      "lean": "center",
+      "status": "approved",
+      "reason": "Widely cited media-bias assessments categorize this outlet as having a centrist editorial perspective.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "hindusthan samachar english": {
+      "name": "Hindusthan Samachar English",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The agency is widely associated with reporting that aligns with nationalist perspectives.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "hiru news": {
+      "name": "Hiru News",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "Sri Lanka",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "https://www.indiagazette.com/": {
+      "name": "https://www.indiagazette.com/",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This site functions as a news aggregator rather than an original reporting outlet.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "ign india": {
+      "name": "IGN India",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "The outlet focuses exclusively on entertainment, gaming, and technology news.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "india news network": {
+      "name": "India News Network",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is an aggregator service rather than a primary news outlet with a distinct editorial voice.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "india today": {
+      "name": "India Today",
+      "lean": "center",
+      "status": "approved",
+      "reason": "Mainstream news group generally regarded as centrist; criticised from both sides.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "india tv news": {
+      "name": "India TV News",
+      "lean": "lean_right",
+      "status": "approved",
+      "reason": "Widely seen as favourable to the ruling BJP government.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "india's news.net": {
+      "name": "India's News.Net",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "This is an automated news aggregator site rather than a traditional editorial news outlet.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "india.com": {
+      "name": "India.com",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Portal mixing news and entertainment; no established political lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "indian television dot com": {
+      "name": "Indian Television Dot Com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "The site is a trade publication focused on the business of the television and media industry.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "indtoday": {
+      "name": "INDToday",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "The outlet is a niche news aggregator with insufficient data to determine a clear editorial lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "informat.ro": {
+      "name": "Informat.ro",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "There is insufficient information regarding the editorial leanings of this specific outlet.",
+      "country": "Romania",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "inshorts": {
+      "name": "Inshorts",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a news aggregator that summarizes content from various sources without its own editorial lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "iol": {
+      "name": "IOL",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "South Africa",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "jagran josh": {
+      "name": "Jagran Josh",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is primarily an educational and exam-preparation resource rather than a political news outlet.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "jammu links news": {
+      "name": "Jammu Links News",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This appears to be a local news aggregator or portal with no clear editorial lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "kalinga tv": {
+      "name": "Kalinga TV",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "kalkine india": {
+      "name": "Kalkine India",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a financial research and investment news platform without a clear political lean.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "kashmir independent media service": {
+      "name": "Kashmir Independent Media Service",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "There is insufficient information to determine the editorial lean of this outlet.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "kashmir life": {
+      "name": "Kashmir Life",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "kashmir news observer": {
+      "name": "Kashmir News Observer",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "The outlet is a regional news agency whose editorial lean is not clearly defined or widely assessed.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "kashmir observer": {
+      "name": "Kashmir Observer",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "kashmir vision": {
+      "name": "Kashmir Vision",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "There is insufficient information to determine the editorial lean of this outlet.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "kursiv media узбекистан": {
+      "name": "Kursiv Media Узбекистан",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "The outlet operates in a restrictive media environment where editorial independence is difficult to assess.",
+      "country": "Uzbekistan",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "latest news from azerbaijan": {
+      "name": "Latest news from Azerbaijan",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a generic news feed or aggregator rather than a specific news outlet.",
+      "country": "Azerbaijan",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "lawchakra": {
+      "name": "LawChakra",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This outlet is a niche legal news platform with insufficient editorial history to determine a political lean.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "limapagi": {
+      "name": "Limapagi",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "The outlet is a digital media platform with insufficient data on its editorial lean.",
+      "country": "Indonesia",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "live law": {
+      "name": "Live Law",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Specialist outlet without an established political lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "livechennai": {
+      "name": "LiveChennai",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "livemint": {
+      "name": "Livemint",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is known for its focus on business and economic reporting with a neutral editorial tone.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "lokmat times": {
+      "name": "Lokmat Times",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is generally considered to maintain a neutral editorial stance in its reporting.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "magzter": {
+      "name": "Magzter",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Magzter is a digital magazine newsstand platform that aggregates content from various publishers.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "maktoob": {
+      "name": "Maktoob",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "The outlet focuses on reporting issues related to marginalized communities and human rights.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "mashable": {
+      "name": "Mashable",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Specialist outlet without an established political lean.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "mathrubhumi english": {
+      "name": "Mathrubhumi English",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is known for its regional focus and generally neutral editorial reporting.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "metro vaartha": {
+      "name": "Metro Vaartha",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "There is insufficient information to determine the editorial lean of this regional publication.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "mid-day": {
+      "name": "Mid-Day",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is a tabloid-style newspaper that focuses on local news and entertainment.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "millenniumpost": {
+      "name": "MillenniumPost",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "minute mirror": {
+      "name": "Minute Mirror",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "The outlet lacks sufficient independent media bias assessments to determine an editorial lean.",
+      "country": "Pakistan",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "moneycontrol.com": {
+      "name": "Moneycontrol.com",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet focuses primarily on financial and business news with a neutral editorial tone.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "nakkheeran": {
+      "name": "Nakkheeran",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "narendramodi.in": {
+      "name": "NarendraModi.in",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "nbc news": {
+      "name": "NBC News",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "Media bias assessments generally categorize the outlet's reporting and editorial choices as leaning left of center.",
+      "country": "USA",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "ndtv": {
+      "name": "NDTV",
+      "lean": "center",
+      "status": "approved",
+      "reason": "Long seen as government-critical; since the 2022 Adani Group takeover widely described as more centrist. Contested: worth your own check.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "ndtv profit": {
+      "name": "NDTV Profit",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet focuses on financial and market news with a neutral editorial approach.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "news on air": {
+      "name": "News On AIR",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "news18": {
+      "name": "News18",
+      "lean": "lean_right",
+      "status": "approved",
+      "reason": "The network is widely perceived to align with the editorial positions of the ruling Bharatiya Janata Party.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "news24online": {
+      "name": "News24Online",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "news9live": {
+      "name": "News9live",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "newsbreak: local news & alerts": {
+      "name": "NewsBreak: Local News & Alerts",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a news aggregator platform that compiles content from various sources.",
+      "country": "USA",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "newsbytes": {
+      "name": "NewsBytes",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "News-summary service; no established political lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "newscord": {
+      "name": "NewsCord",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is an aggregator service that does not produce original editorial content.",
+      "country": "Global",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "newswire": {
+      "name": "Newswire",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a press release distribution service rather than an editorial news outlet.",
+      "country": "Global",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "nktv": {
+      "name": "NKTV",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This outlet lacks sufficient public information regarding its editorial leanings.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "odisha bytes": {
+      "name": "Odisha Bytes",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "organiser": {
+      "name": "Organiser",
+      "lean": "right",
+      "status": "approved",
+      "reason": "The publication is widely recognized as the mouthpiece of the Rashtriya Swayamsevak Sangh.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "outlook india": {
+      "name": "Outlook India",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "The outlet is known for its critical investigative journalism and liberal editorial perspective.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "outlook respawn": {
+      "name": "Outlook Respawn",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "This is a specialized gaming and technology section of a larger media group.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "parade magazine": {
+      "name": "Parade Magazine",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a lifestyle and entertainment publication.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "pgurus": {
+      "name": "PGurus",
+      "lean": "right",
+      "status": "approved",
+      "reason": "The outlet is known for its strong support of right-wing political ideologies and the ruling government.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "phonearena": {
+      "name": "PhoneArena",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a technology news site focused on mobile devices.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "pragativadi": {
+      "name": "Pragativadi",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "prameyanews.com": {
+      "name": "prameyanews.com",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "press information bureau": {
+      "name": "Press Information Bureau",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "press trust of india": {
+      "name": "Press Trust of India",
+      "lean": "center",
+      "status": "approved",
+      "reason": "As a news agency, it is mandated to provide objective and factual reporting to its subscribers.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "primexbt": {
+      "name": "PrimeXBT",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a financial trading platform and not a news organization.",
+      "country": "Global",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "punch newspapers": {
+      "name": "Punch Newspapers",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "Nigeria",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "puthiyathalaimurai": {
+      "name": "Puthiyathalaimurai",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is a mainstream news channel that focuses on objective reporting.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "rediff moneywiz": {
+      "name": "Rediff MoneyWiz",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a financial news aggregator and toolset rather than a primary news outlet.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "rediff.com": {
+      "name": "Rediff.com",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Portal mixing news and wire copy; no established political lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "republic world": {
+      "name": "Republic World",
+      "lean": "right",
+      "status": "approved",
+      "reason": "The outlet is widely recognized for its strong support of the ruling government and nationalist editorial positions.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "reuters": {
+      "name": "Reuters",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is widely recognized for its commitment to factual, non-partisan reporting.",
+      "country": "United Kingdom",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "rising kashmir": {
+      "name": "Rising Kashmir",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "rock paper shotgun": {
+      "name": "Rock Paper Shotgun",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a specialized video game journalism website.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "samaa tv": {
+      "name": "samaa tv",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "Pakistan",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "scroll.in": {
+      "name": "Scroll.in",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "The outlet is frequently cited for its progressive editorial stance and critical coverage of the current government.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "sky news": {
+      "name": "Sky News",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is generally regarded as maintaining a neutral and objective approach to news reporting.",
+      "country": "UK",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "smestreet": {
+      "name": "SMEStreet",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a niche business publication focused on small and medium enterprises.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "south china morning post": {
+      "name": "South China Morning Post",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet maintains a professional editorial standard while navigating complex regional political pressures.",
+      "country": "Hong Kong",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "sri lanka guardian": {
+      "name": "Sri Lanka Guardian",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "Sri Lanka",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "sri lanka mirror": {
+      "name": "Sri Lanka Mirror",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "Sri Lanka",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "swarajya": {
+      "name": "Swarajya",
+      "lean": "right",
+      "status": "approved",
+      "reason": "The publication is widely recognized for its right-leaning editorial perspective and support for conservative viewpoints.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "telegraph india": {
+      "name": "Telegraph India",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "The outlet is frequently noted for its critical stance toward the ruling government.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "thanthi tv": {
+      "name": "Thanthi TV",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is a major regional news channel that maintains a neutral editorial position.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the american bazaar": {
+      "name": "The American Bazaar",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The publication focuses on news relevant to the Indian diaspora without a clear partisan bias.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "the bengaluru live": {
+      "name": "The Bengaluru Live",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a local news outlet with insufficient information to determine a clear political lean.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the blunt times": {
+      "name": "The Blunt Times",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "The outlet is a small or emerging publication with insufficient data to determine its lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the csr journal": {
+      "name": "The CSR Journal",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a specialized publication focused on corporate social responsibility rather than political news.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the daily jagran": {
+      "name": "The Daily Jagran",
+      "lean": "lean_right",
+      "status": "approved",
+      "reason": "The newspaper is widely recognized for its conservative and nationalist editorial perspective.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the economic times": {
+      "name": "The Economic Times",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet primarily focuses on business and economic news with a neutral political stance.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the guardian": {
+      "name": "The Guardian",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "Progressive editorial line; media-bias assessments usually place it left of centre.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the hawk": {
+      "name": "The Hawk",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The publication focuses on general news reporting without a clear partisan editorial stance.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "the hindu": {
+      "name": "The Hindu",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "Commonly described as centre-left; editorials often critical of the ruling BJP.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the independent": {
+      "name": "The Independent",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "The publication is widely recognized for its socially liberal editorial positions.",
+      "country": "UK",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the indian express": {
+      "name": "The Indian Express",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is known for its investigative journalism and balanced editorial perspective.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the meghalayan express": {
+      "name": "The Meghalayan Express",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the new indian express": {
+      "name": "The New Indian Express",
+      "lean": "center",
+      "status": "approved",
+      "reason": "Mainstream daily generally regarded as centrist in Indian politics.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the new york times": {
+      "name": "The New York Times",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "The outlet is widely recognized for its progressive editorial board and reporting style.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the news minute": {
+      "name": "The News Minute",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "The outlet is known for its focus on social justice issues and critical reporting on government policies.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the northlines": {
+      "name": "The Northlines",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the pioneer": {
+      "name": "The Pioneer",
+      "lean": "lean_right",
+      "status": "approved",
+      "reason": "The newspaper is known for its conservative editorial stance and support for nationalist policies.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the shillong times": {
+      "name": "The Shillong Times",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the statesman": {
+      "name": "The Statesman",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is a long-standing newspaper known for its traditional and generally neutral editorial approach.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the straits times": {
+      "name": "The Straits Times",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is known for its alignment with the mainstream policy positions of the Singaporean government.",
+      "country": "Singapore",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the times of india": {
+      "name": "The Times of India",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The newspaper generally maintains a centrist editorial stance, though it can vary by regional edition.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the times of israel": {
+      "name": "The Times of Israel",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is generally considered to provide balanced reporting on Israeli political affairs.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the tribune": {
+      "name": "The Tribune",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The newspaper is widely regarded for its independent and balanced editorial approach.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "the week": {
+      "name": "THE WEEK",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The magazine is known for its balanced reporting and analysis of current affairs.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "theopenpress.in": {
+      "name": "theopenpress.in",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This appears to be a press release or minor news site with insufficient information to determine a lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "theprint": {
+      "name": "ThePrint",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet maintains a mix of diverse political viewpoints and investigative reporting.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "times now": {
+      "name": "Times Now",
+      "lean": "right",
+      "status": "approved",
+      "reason": "The network is known for its aggressive, nationalist editorial stance and support for the ruling government.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "tom's guide": {
+      "name": "Tom's Guide",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a technology and consumer product review site.",
+      "country": "",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "tupaki english": {
+      "name": "Tupaki English",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "Not enough well-established information on its editorial lean to place it on a side.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "udayavani": {
+      "name": "Udayavani",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is a regional newspaper that maintains a generally neutral editorial stance.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "vartha bharati": {
+      "name": "Vartha Bharati",
+      "lean": "lean_left",
+      "status": "approved",
+      "reason": "The outlet is known for its focus on minority issues and critical reporting on right-wing politics.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "www.suaralandak.co.id": {
+      "name": "www.suaralandak.co.id",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a local news site with insufficient information to determine a clear editorial lean.",
+      "country": "Indonesia",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "www.thehawk.in": {
+      "name": "www.thehawk.in",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The website functions as a general news portal with no distinct political bias.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "yahoo": {
+      "name": "Yahoo",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Yahoo is a news aggregator that syndicates content from a wide variety of sources rather than producing its own editorial content.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "yahoo finance": {
+      "name": "Yahoo Finance",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "This is a financial news aggregator that does not maintain a consistent editorial lean.",
+      "country": "Global",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "yeni safak english": {
+      "name": "Yeni Safak English",
+      "lean": "right",
+      "status": "draft",
+      "reason": "The outlet is known for its strong support of the current government and conservative religious policies.",
+      "country": "Turkey",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "zoom news": {
+      "name": "Zoom News",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "The outlet lacks sufficient public information to determine its editorial lean.",
+      "country": "India",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "شبكة تواصل الإخبارية": {
+      "name": "شبكة تواصل الإخبارية",
+      "lean": "unknown",
+      "status": "approved",
+      "reason": "There is insufficient information available to determine the editorial lean of this outlet.",
+      "country": "Syria",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    },
+    "وكالة سوا الإخبارية": {
+      "name": "وكالة سوا الإخبارية",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The agency provides general news coverage focused on regional events without a clear partisan affiliation.",
+      "country": "Palestine",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-13"
+    },
+    "联合早报": {
+      "name": "联合早报",
+      "lean": "center",
+      "status": "approved",
+      "reason": "The outlet is generally considered to reflect the pragmatic and neutral stance of the Singaporean government.",
+      "country": "Singapore",
+      "source": "claude-review",
+      "updated": "2026-12-13"
+    }
+  }
+}

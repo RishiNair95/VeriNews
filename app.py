@@ -19,8 +19,14 @@ for _k in ("NEWSAPI_KEY", "GEMINI_API_KEY", "GEMINI_MODEL"):
     except Exception:
         pass
 
+from views.theme import theme_switch  # noqa: E402
+
+theme_switch()
+
 pg = st.navigation([
-    st.Page("views/feed.py", title="News feed", icon="🗞️", default=True),
-    st.Page("views/compare.py", title="Compare coverage", icon="⚖️"),
+    st.Page("views/balanced.py", title="Balanced news", icon="⚖️", default=True),
+    st.Page("views/feed.py", title="News feed", icon="🗞️"),
+    st.Page("views/compare.py", title="Compare coverage", icon="🔍"),
+    st.Page("views/labels.py", title="Outlet labels", icon="🏷️"),
 ], position="top")
 pg.run()

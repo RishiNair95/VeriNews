@@ -8,8 +8,8 @@ import streamlit as st
 from news_compare import stories as storymod
 from news_compare.google_news import REGIONS
 from news_compare.models import Article, SourceError
-from news_compare.pipeline import SearchOptions, SearchResult
-from views.common import cached_search, cached_top_stories, init_state, key_for, set_comparison
+from news_compare.pipeline import SearchResult
+from views.common import cached_search, cached_top_stories, init_state, key_for, set_comparison, story_result
 
 ss = init_state()
 ss.setdefault("feed_q", "")
@@ -83,23 +83,12 @@ def byline(a: Article) -> str:
 
 st.markdown("""<style>
 a.nf-lead {font-size:1.12rem; font-weight:600; line-height:1.35; text-decoration:none !important;
-           color:#1a1c1f !important}
-a.nf-rel {text-decoration:none !important; color:#1a1c1f !important}
-a.nf-lead:hover, a.nf-rel:hover {text-decoration:underline !important; color:#1f6feb !important}
-.nf-meta {color:#5f6368; font-size:.82rem}
-.nf-item {margin:.55rem 0 0 0; padding-left:.7rem; border-left:3px solid #e3e7ee}
+           color:inherit !important}
+a.nf-rel {text-decoration:none !important; color:inherit !important}
+a.nf-lead:hover, a.nf-rel:hover {text-decoration:underline !important}
+.nf-meta {opacity:.68; font-size:.82rem}
+.nf-item {margin:.55rem 0 0 0; padding-left:.7rem; border-left:3px solid rgba(128,128,128,.28)}
 </style>""", unsafe_allow_html=True)
-
-
-def story_result(s: storymod.Story) -> SearchResult:
-    """What the Compare page shows for a story picked here."""
-    if result is not None:  # topic search: keep the whole search, select the story
-        return result
-    return SearchResult(
-        topic=s.lead.title, articles=list(s.articles), counts={"google_news": len(s.articles)},
-        options=SearchOptions(sources=("google_news",), days=1, region=region),
-        notes=["These articles are Google News' own grouping for one headline story, not a topic search. "
-               "Search the topic above for wider coverage."])
 
 
 def render_story(s: storymod.Story, i: int) -> None:
@@ -119,7 +108,7 @@ def render_story(s: storymod.Story, i: int) -> None:
         c_info.caption(f"{len(s.articles)} article(s) · {n_out} outlet(s) · {how}")
         if n_out >= 2 and c_cmp.button("Compare this story", key=f"cmp_{i}_{key_for(lead.url)}",
                                        use_container_width=True):
-            set_comparison(s.articles, story_result(s), lead.title)
+            set_comparison(s.articles, story_result(s, result, region), lead.title)
             st.switch_page("views/compare.py")
 
 
