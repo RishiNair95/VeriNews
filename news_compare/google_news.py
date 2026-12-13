@@ -43,37 +43,52 @@ def _parse_time(s: str) -> datetime | None:
         return None
 
 
+def entry_to_article(e) -> Article | None:
+    """One feedparser entry -> Article (None if it has no link)."""
+    link = e.get("link")
+    if not link:
+        return None
+    src = e.get("source") or {}
+    outlet_name = (src.get("title") or "").strip()
+    title = (e.get("title") or "").strip()
+    suffix = f" - {outlet_name}"
+    if outlet_name and title.endswith(suffix):
+        title = title[: -len(suffix)].strip()
+    return Article(
+        source_api="google_news",
+        url=link,
+        title=title,
+        outlet_domain=normalize_domain(src.get("href") or ""),
+        outlet_name=outlet_name,
+        time=_parse_time(e.get("published", "")),
+        time_kind="published (per Google News)",
+        snippet=None,
+        url_is_redirect=True,
+        extra={"outlet_homepage": src.get("href", "")},
+    )
+
+
 def parse_feed(xml: str | bytes) -> list[Article]:
-    feed = feedparser.parse(xml)
-    out: list[Article] = []
-    for e in feed.entries:
-        link = e.get("link")
-        if not link:
-            continue
-        src = e.get("source") or {}
-        outlet_name = (src.get("title") or "").strip()
-        title = (e.get("title") or "").strip()
-        suffix = f" - {outlet_name}"
-        if outlet_name and title.endswith(suffix):
-            title = title[: -len(suffix)].strip()
-        out.append(Article(
-            source_api="google_news",
-            url=link,
-            title=title,
-            outlet_domain=normalize_domain(src.get("href") or ""),
-            outlet_name=outlet_name,
-            time=_parse_time(e.get("published", "")),
-            time_kind="published (per Google News)",
-            snippet=None,
-            url_is_redirect=True,
-            extra={"outlet_homepage": src.get("href", "")},
-        ))
-    return out
+    return [a for a in (entry_to_article(e) for e in feedparser.parse(xml).entries) if a]
+
+
+def fetch_feed(url: str, *, region: str = "India", params: dict | None = None,
+               session: requests.Session | None = None) -> bytes:
+    """GET a Google News RSS URL for an edition; raises SourceError with a readable message."""
+    hl, gl, ceid = REGIONS.get(region, REGIONS["India"])
+    http = session or requests
+    try:
+        r = http.get(url, params={**(params or {}), "hl": hl, "gl": gl, "ceid": ceid},
+                     headers={"User-Agent": UA}, timeout=30)
+    except requests.RequestException as e:
+        raise SourceError(f"Google News unreachable: {e.__class__.__name__}") from e
+    if r.status_code != 200:
+        raise SourceError(f"Google News RSS returned HTTP {r.status_code}.")
+    return r.content
 
 
 def search(topic: str, *, exact_phrase: bool = True, when: str | None = "7d",
            region: str = "India", session: requests.Session | None = None) -> list[Article]:
-    hl, gl, ceid = REGIONS.get(region, REGIONS["India"])
     if not topic.strip():
         raise SourceError("Enter a topic to search.")
     q = topic.strip()
@@ -81,15 +96,7 @@ def search(topic: str, *, exact_phrase: bool = True, when: str | None = "7d",
         q = f'"{q}"'
     if when:
         q += f" when:{when}"
-    http = session or requests
-    try:
-        r = http.get(ENDPOINT, params={"q": q, "hl": hl, "gl": gl, "ceid": ceid},
-                     headers={"User-Agent": UA}, timeout=30)
-    except requests.RequestException as e:
-        raise SourceError(f"Google News unreachable: {e.__class__.__name__}") from e
-    if r.status_code != 200:
-        raise SourceError(f"Google News RSS returned HTTP {r.status_code}.")
-    return parse_feed(r.content)
+    return parse_feed(fetch_feed(ENDPOINT, region=region, params={"q": q}, session=session))
 
 
 _decode_lock = threading.Lock()

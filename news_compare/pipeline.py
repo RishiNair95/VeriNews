@@ -64,7 +64,7 @@ def group_by_outlet(articles: list[Article]) -> dict[str, list[Article]]:
     """
     groups: dict[str, list[Article]] = defaultdict(list)
     for a in articles:
-        groups[a.outlet_domain or "unknown"].append(a)
+        groups[a.outlet_domain or a.outlet_name.lower().strip() or "unknown"].append(a)
     min_t = datetime.min.replace(tzinfo=timezone.utc)
     return {k: sorted(v, key=lambda a: a.time or min_t, reverse=True)
             for k, v in sorted(groups.items())}

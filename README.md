@@ -19,9 +19,22 @@ Keys: copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` (git-i
 `GEMINI_API_KEY` (free key at https://aistudio.google.com/apikey) and optionally `NEWSAPI_KEY`.
 Keys are sent in request headers, never in URLs.
 
+## Two pages
+
+- **News feed** (start page): like Google News. With the search box empty, it shows top headlines for an
+  edition, with section tabs (India, World, Business, …). Each story is **Google News' own cluster**: a
+  lead article plus coverage from other outlets. Type a topic to see **every article on it** (up to
+  Google's 100), grouped into stories by similar headlines, or switch to **All articles**. Every item
+  links to its source. **Compare this story** sends a story's articles to the Compare page.
+- **Compare coverage**: the comparison tool below.
+
+Story grouping for topic searches (`news_compare/stories.py`) is agglomerative, average-linkage clustering
+on headline words, ignoring the topic's own words. It's tuned on live searches but can still join
+or split events, so the Compare page asks you to check the selection before analysing.
+
 ## Main workflow: arguments across outlets
 
-1. Search a topic (e.g. *delimitation bill*) on the main page. **Search options** has the Google News
+1. Search a topic (e.g. *delimitation bill*) on the Compare page, or press **Compare this story** in the feed. **Search options** has the Google News
    edition (default India), look-back window and sources. GDELT is off by default (slow, often
    rate-limited). If an exact-phrase search finds almost nothing, the app retries with all words and says so.
 2. In **Results by outlet**, tick articles about the **same event**.
@@ -47,6 +60,8 @@ Results are cached per article and model, so re-running costs nothing.
 topic ─► gdelt.py ─────┐
       ─► google_news.py ├─► pipeline.run_search (parallel, dedupe, group by domain) ─► app.py (Streamlit)
       ─► newsapi.py ────┘                                                           └► __main__.py (CLI)
+headlines/sections ─► stories.py (Google's clusters) ─► views/feed.py ─► "Compare this story" ─► views/compare.py
+topic search results ─► stories.cluster_by_headline ─┘          (app.py = page config + navigation)
 reader selects same-event articles ─► article_text.py (fetch page on demand)
                                     ├► attribution.py (regex quote/attribution detection)
                                     └► arguments.py + llm.py (Gemini: extract → verify excerpt → group)
