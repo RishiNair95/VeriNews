@@ -1,36 +1,32 @@
-"""Light / dark switch, shown at the top right of every page.
+"""Light / dark switch, pinned to the top right of the header on every page (CSS in views/ui.py).
 
 Streamlit keeps the reader's theme choice in the browser's localStorage, under one key per page path
-(`stActiveTheme-<path>-v2`, value "Light" or "Dark"), and reads it when the page loads. There's no
-Python API to change it, so the switch writes that key for every page of the app and reloads the page.
-This switches the whole app, tables included, which CSS overrides can't do.
-Reloading starts a fresh session, so the current comparison selection is cleared.
+(`stActiveTheme-<path>-v2`, value "Light" or "Dark"), read when a page loads. There's no Python API
+to change it, so the switch writes that key for every page of the site and reloads the page. This
+switches the whole site, tables included, which CSS overrides can't do.
+Reloading starts a fresh session, so an in-progress comparison selection is cleared.
 """
 from __future__ import annotations
 
 import json
 
 import streamlit as st
-import streamlit.components.v1 as components
 
-PAGE_PATHS = ["/", "/balanced", "/feed", "/compare", "/labels"]
 _KEY_VERSION = 2  # Streamlit 1.68 frontend: CACHED_THEME_VERSION
 
 
-def _apply(mode: str) -> None:
-    paths = json.dumps(PAGE_PATHS)
-    components.html(f"""<script>
-      const w = window.parent;
-      const paths = new Set({paths}.concat([w.location.pathname]));
-      for (const p of paths) w.localStorage.setItem(`stActiveTheme-${{p}}-v{_KEY_VERSION}`, JSON.stringify("{mode}"));
-      w.location.reload();
-    </script>""", height=0)
+def _apply(mode: str, paths: list[str]) -> None:
+    # Runs in the page itself (no iframe). Only our own constants go into the script.
+    st.html(f"""<script>
+      const paths = new Set({json.dumps(paths)}.concat([window.location.pathname]));
+      for (const p of paths) window.localStorage.setItem(`stActiveTheme-${{p}}-v{_KEY_VERSION}`, JSON.stringify("{mode}"));
+      window.location.reload();
+    </script>""", unsafe_allow_javascript=True)
 
 
-def theme_switch() -> None:
+def theme_switch(url_paths: list[str]) -> None:
+    """`url_paths`: every page's URL path without the slash ("" for the home page)."""
     current = st.context.theme.type or "light"
-    _, right = st.columns([5, 1])
-    dark = right.toggle("🌙 Dark", value=current == "dark", key="dark_mode_switch",
-                        help="Switch between light and dark mode. The page reloads to apply it.")
+    dark = st.toggle(":material/dark_mode: Dark", value=current == "dark", key="theme_toggle")
     if dark != (current == "dark"):
-        _apply("Dark" if dark else "Light")
+        _apply("Dark" if dark else "Light", sorted({"/" + p.strip("/") for p in url_paths} | {"/"}))

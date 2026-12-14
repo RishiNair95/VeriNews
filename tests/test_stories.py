@@ -86,6 +86,20 @@ def test_time_ago():
     assert stories.time_ago(NOW - timedelta(days=30), NOW) == "13 Nov 2026"
 
 
+def test_story_id_is_stable_and_follows_the_lead():
+    a, b = art("Lead headline", url="https://news.google.com/rss/articles/A"), art("Other", url="https://x/B")
+    assert stories.Story([a, b]).id == stories.Story([a]).id != stories.Story([b, a]).id
+    assert len(stories.Story([a]).id) == 12
+
+
+def test_clustering_ties_break_the_same_way_regardless_of_float_noise():
+    # Three pairs with exactly equal similarity: the later pair in feed order joins first, every time.
+    arts = [art("alpha beta gamma one"), art("alpha beta gamma two"), art("delta epsilon zeta three"),
+            art("delta epsilon zeta four")]
+    ss = stories.cluster_by_headline(arts)
+    assert sorted(len(s.articles) for s in ss) == [2, 2]
+
+
 def test_outlets_without_domain_group_by_name():
     groups = group_by_outlet([art("a", "The Hindu"), art("b", "The Hindu"), art("c", "BBC")])
     assert set(groups) == {"the hindu", "bbc"}

@@ -13,6 +13,7 @@ from __future__ import annotations
 import json
 import re
 import threading
+from contextlib import contextmanager
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -28,7 +29,7 @@ SIDE_LABELS = {"left": "From the Left", "center": "From the Center", "right": "F
 SIDE_OF = {"left": "left", "lean_left": "left", "center": "center", "lean_right": "right", "right": "right"}
 
 DEFAULT_PATH = Path(__file__).resolve().parent.parent / "data" / "outlet_leans.json"
-_lock = threading.Lock()
+_lock = threading.RLock()
 
 
 def outlet_key(name: str) -> str:
@@ -74,7 +75,7 @@ class LeanTable:
     def save(self) -> None:
         with _lock:
             self.path.parent.mkdir(parents=True, exist_ok=True)
-            data = {"note": "Outlet lean labels for VeriNews. Edit in the app (Outlet labels page) or here. "
+            data = {"note": "Outlet lean labels for VeriNews. Edit in the app (Media ratings page, editor mode) or here. "
                             "lean: left|lean_left|center|lean_right|right|unknown; status: draft|approved.",
                     "outlets": {k: asdict(e) for k, e in sorted(self.entries.items())}}
             tmp = self.path.with_suffix(".tmp")
@@ -115,7 +116,28 @@ class LeanTable:
         return out
 
 
+@contextmanager
+def editing(path: Path | str = DEFAULT_PATH):
+    """Read-modify-write the table safely: `with editing() as t: t.set(...)`.
+    Reloads the file under the lock, so a background labelling job and an editor saving at the
+    same time can't overwrite each other's changes. Saves on success only."""
+    with _lock:
+        table = LeanTable(path)
+        yield table
+        table.save()
+
+
 # ---------------- Gemini drafts ----------------
+# What a draft label rests on. Only a known editorial record can place an outlet on a side; for the
+# rest the label is forced to 'unknown' with a standard reason, whatever lean the model suggested.
+# (Models tend to file outlets they can't place under 'center', which would inflate that column.)
+BASIS_RECORD = "known_editorial_record"
+UNRATED_BASES = {
+    "no_known_record": "Not enough is known about this outlet's editorial record to place it.",
+    "not_general_news": "Specialist publication that rarely covers politics: not placed on a side.",
+    "state_or_official": "State-run or official source: not placed on a political side.",
+    "aggregator_or_platform": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+}
 DRAFT_SCHEMA = {
     "type": "OBJECT",
     "properties": {"outlets": {"type": "ARRAY", "items": {
@@ -123,10 +145,12 @@ DRAFT_SCHEMA = {
         "properties": {
             "name": {"type": "STRING"},
             "country": {"type": "STRING"},
+            "basis": {"type": "STRING", "enum": [BASIS_RECORD, *UNRATED_BASES]},
             "lean": {"type": "STRING", "enum": LEANS},
             "reason": {"type": "STRING"},
         },
-        "required": ["name", "lean", "reason"],
+        "required": ["name", "basis", "lean", "reason"],
+        "propertyOrdering": ["name", "country", "basis", "lean", "reason"],
     }}},
     "required": ["outlets"],
 }
@@ -135,21 +159,33 @@ DRAFT_SYSTEM = (
     "You help a reader label news outlets by their commonly perceived overall editorial lean. "
     "These are drafts the reader will review. Be conservative: if the outlet is not well known to you, "
     "is a government body, press release service, aggregator, blog, or non-news site, or if its lean is "
-    "genuinely disputed, answer 'unknown'. Judge the lean relative to the politics of the outlet's own "
-    "country, not the US. Never infer lean from the outlet's name alone. The reason must be one short, "
-    "neutral sentence on what the label is based on (e.g. editorial positions, ownership, widely cited "
-    "media-bias assessments); do not insult or praise."
+    "genuinely disputed, answer 'unknown'. Also answer 'unknown' for specialist or trade publications that "
+    "rarely cover politics (technology, gadgets, gaming, sports, entertainment, lifestyle, science, health, "
+    "legal or industry news) and for small local outlets you know little about: only rate general-news and "
+    "current-affairs outlets with a known editorial record. 'center' is a rating like any other, not a "
+    "default for outlets you can't place. Judge the lean relative to the politics of the outlet's own "
+    "country, not the US. Never infer lean from the outlet's name alone. "
+    "First give the basis: 'known_editorial_record' only if the lean (center included) rests on documented "
+    "editorial positions, ownership or party ties, or widely cited media-bias assessments; "
+    "'no_known_record' if you know little about it or it has no documented lean (most small local papers "
+    "and TV stations); 'not_general_news' for specialist publications; 'state_or_official' for state-run "
+    "media, government bodies and official agencies; 'aggregator_or_platform' for aggregators, portals and "
+    "platforms that mostly carry others' reporting. The reason must be one short, neutral sentence on what "
+    "the label is based on; do not insult or praise."
 )
 BATCH = 40
 
 
 def draft_leans(client: LLMClient, outlet_names: list[str]) -> tuple[list[LeanEntry], str | None]:
     """Ask the model for draft labels. Returns (entries with status='draft', error or None).
-    Names the model returns that weren't asked for are ignored."""
+    Names the model returns that weren't asked for are ignored. An outlet the model skipped in a
+    batch that otherwise worked gets an 'unknown' draft, so it isn't asked about again on every page
+    load. Outlets in a batch that failed get nothing (they're retried later)."""
     asked = {outlet_key(n): n for n in outlet_names if outlet_key(n)}
     out: list[LeanEntry] = []
     names = list(asked.values())
     error = None
+    source = f"gemini:{getattr(client, 'model', 'llm')}"
     for i in range(0, len(names), BATCH):
         chunk = names[i:i + BATCH]
         prompt = ("Draft a lean label for each of these news outlets. Return one item per outlet, using the "
@@ -161,15 +197,24 @@ def draft_leans(client: LLMClient, outlet_names: list[str]) -> tuple[list[LeanEn
             continue
         got = res.get("outlets", []) if isinstance(res, dict) else []
         now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        done: set[str] = set()
         for item in got:
             if not isinstance(item, dict):
                 continue
             k = outlet_key(str(item.get("name", "")))
-            if k not in asked:
+            if k not in asked or k in done:
                 continue
+            done.add(k)
             lean = item.get("lean") if item.get("lean") in LEANS else "unknown"
-            out.append(LeanEntry(name=asked[k], lean=lean, status="draft",
-                                 reason=str(item.get("reason", "")).strip()[:300],
+            reason = str(item.get("reason", "")).strip()[:300]
+            basis = item.get("basis")
+            if basis in UNRATED_BASES or (basis is not None and basis != BASIS_RECORD):
+                lean, reason = "unknown", UNRATED_BASES.get(basis, UNRATED_BASES["no_known_record"])
+            out.append(LeanEntry(name=asked[k], lean=lean, status="draft", reason=reason,
                                  country=str(item.get("country", "")).strip()[:60],
-                                 source=f"gemini:{getattr(client, 'model', 'llm')}", updated=now))
+                                 source=source, updated=now))
+        for n in chunk:
+            if outlet_key(n) not in done:
+                out.append(LeanEntry(name=n, lean="unknown", status="draft",
+                                     reason="No label suggested for this outlet.", source=source, updated=now))
     return out, error

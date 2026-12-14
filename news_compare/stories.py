@@ -13,9 +13,11 @@ Outlets are never ranked or scored.
 """
 from __future__ import annotations
 
+import hashlib
 import html
+import math
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timezone
 
 import feedparser
@@ -50,6 +52,11 @@ class Story:
     @property
     def lead(self) -> Article:
         return self.articles[0]
+
+    @property
+    def id(self) -> str:
+        """Stable id for links to the story page: a hash of the lead article's URL."""
+        return hashlib.sha1(self.lead.url.encode()).hexdigest()[:12]
 
     @property
     def outlets(self) -> list[str]:
@@ -160,27 +167,43 @@ def cluster_by_headline(articles: list[Article], topic: str = "", similarity: fl
     loosely related headlines from collapsing into one giant story.
 
     Within a story, and between stories, the feed's own order is kept; the first article leads.
+
+    Implementation: each cluster keeps the SUM of its pairwise similarities to every other cluster
+    and the max shared-word count, updated on each merge, and only pairs that share enough words
+    are candidates. Similarities are exact integers over a common denominator, so equal averages
+    compare equal and ties always break the same way (the later pair in feed order wins).
+    100 headlines take a few milliseconds.
     """
     ignore = headline_tokens(topic)
     toks = [headline_tokens(a.title, ignore) for a in articles]
     n = len(articles)
-    sim = [[_jaccard(toks[i], toks[j]) for j in range(n)] for i in range(n)]
-    shared = [[len(toks[i] & toks[j]) for j in range(n)] for i in range(n)]
-    clusters: list[list[int]] = [[i] for i in range(n)]
-    while True:
-        best, best_score = None, similarity
-        for x in range(len(clusters)):
-            for y in range(x + 1, len(clusters)):
-                cx, cy = clusters[x], clusters[y]
-                score = sum(sim[i][j] for i in cx for j in cy) / (len(cx) * len(cy))
-                if score >= best_score and max(shared[i][j] for i in cx for j in cy) >= min_shared:
-                    best, best_score = (x, y), score
-        if best is None:
+    unions = {len(toks[i] | toks[j]) for i in range(n) for j in range(i + 1, n) if toks[i] and toks[j]}
+    denom = math.lcm(*unions) if unions else 1
+    sim = [[0] * n for _ in range(n)]      # cluster-pair sums of Jaccard * denom (exact integers)
+    shared = [[0] * n for _ in range(n)]   # cluster-pair max shared content words
+    cands: set[tuple[int, int]] = set()    # (a, b), a < b, active, sharing >= min_shared words
+    for i in range(n):
+        for j in range(i + 1, n):
+            inter = len(toks[i] & toks[j])
+            shared[i][j] = shared[j][i] = inter
+            if inter:
+                sim[i][j] = sim[j][i] = inter * (denom // len(toks[i] | toks[j]))
+            if inter >= min_shared:
+                cands.add((i, j))
+    members = {i: [i] for i in range(n)}   # cluster slot -> article indexes (slot = its first index)
+    while cands:
+        score, a, b = max((sim[a][b] / (denom * len(members[a]) * len(members[b])), a, b) for a, b in cands)
+        if score < similarity:
             break
-        x, y = best
-        clusters[x] = sorted(clusters[x] + clusters[y])
-        del clusters[y]
-    clusters.sort(key=lambda c: c[0])
+        members[a] = sorted(members[a] + members.pop(b))
+        cands = {p for p in cands if b not in p}
+        for c in members:
+            if c != a:
+                sim[a][c] = sim[c][a] = sim[a][c] + sim[b][c]
+                shared[a][c] = shared[c][a] = max(shared[a][c], shared[b][c])
+                if shared[a][c] >= min_shared:
+                    cands.add((min(a, c), max(a, c)))
+    clusters = sorted(members.values(), key=lambda c: c[0])
     return [Story([articles[i] for i in c], grouped_by="headlines", rank=r) for r, c in enumerate(clusters)]
 
 

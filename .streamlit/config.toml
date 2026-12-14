@@ -1,13 +1,33 @@
 [client]
-toolbarMode = "viewer"     # hide developer menu / Deploy button
+toolbarMode = "minimal"    # no developer menu, Deploy button or "Rerun" menu for readers
 
 [browser]
 gatherUsageStats = false
 
-# Light and dark themes. The "Dark mode" switch at the top right picks one (saved in the browser);
-# with no choice saved, the app follows the device's setting.
+# Look and feel. Headlines use the serif font bundled with Streamlit (no external font requests).
+# The "Dark" switch at the top right picks light or dark (saved in the browser); with no choice
+# saved, the site follows the device's setting.
+[theme]
+font = "sans-serif"
+headingFont = "serif"
+baseRadius = "medium"
+linkUnderline = false
+paddingTop = "1.6rem"
+paddingBottom = "2.5rem"
+headingFontWeights = [700, 700, 650, 600, 600, 600]
+
 [theme.light]
-primaryColor = "#1f6feb"
+primaryColor = "#0f7a64"           # VeriNews teal: never blue/purple/red, which mean Left/Center/Right
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f4f1"
+textColor = "#16181d"
+borderColor = "#e3e3df"
+linkColor = "#0f7a64"
 
 [theme.dark]
-primaryColor = "#4c8dff"
+primaryColor = "#1f9a80"
+backgroundColor = "#121316"
+secondaryBackgroundColor = "#1c1e22"
+textColor = "#ecece8"
+borderColor = "#2c2f35"
+linkColor = "#5cc9b0"

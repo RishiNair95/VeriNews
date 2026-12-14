@@ -1,14 +1,176 @@
 {
-  "note": "Outlet lean labels for VeriNews. Edit in the app (Outlet labels page) or here. lean: left|lean_left|center|lean_right|right|unknown; status: draft|approved.",
+  "note": "Outlet lean labels for VeriNews. Edit in the app (Media ratings page, editor mode) or here. lean: left|lean_left|center|lean_right|right|unknown; status: draft|approved.",
   "outlets": {
+    "11alive.com": {
+      "name": "11Alive.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "1news": {
+      "name": "1News",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a major public-facing news service with a commitment to neutral reporting.",
+      "country": "New Zealand",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "3news": {
+      "name": "3News",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet maintains a standard of neutral reporting on current affairs in New Zealand.",
+      "country": "New Zealand",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "7news": {
+      "name": "7NEWS",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage with a focus on mainstream reporting.",
+      "country": "Australia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "960 the ref": {
+      "name": "960 The Ref",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "9now": {
+      "name": "9Now",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "Australia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "9to5mac": {
+      "name": "9to5Mac",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "a news": {
+      "name": "A News",
+      "lean": "right",
+      "status": "draft",
+      "reason": "This outlet is known for its strong support of the Turkish government and its policies.",
+      "country": "Turkey",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "abc news & headlines – australian broadcasting corporation": {
       "name": "ABC News & Headlines – Australian Broadcasting Corporation",
       "lean": "center",
       "status": "draft",
-      "reason": "The public broadcaster is mandated by law to provide balanced and impartial news coverage.",
+      "reason": "The public broadcaster is mandated by charter to provide balanced and impartial news.",
       "country": "Australia",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "abc news - breaking news, latest news and videos": {
+      "name": "ABC News - Breaking News, Latest News and Videos",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is widely considered to provide mainstream, fact-based reporting.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "abc11 news": {
+      "name": "ABC11 News",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local television station that follows standard journalistic practices.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "abc7 bay area": {
+      "name": "ABC7 Bay Area",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "abc7 chicago": {
+      "name": "ABC7 Chicago",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "abc7 los angeles": {
+      "name": "ABC7 Los Angeles",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "abp live english": {
+      "name": "ABP Live English",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The outlet is frequently associated with nationalist perspectives in its editorial coverage.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "ada derana": {
+      "name": "Ada Derana",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage with a focus on reporting current events.",
+      "country": "Sri Lanka",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "adgully": {
+      "name": "Adgully",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "afp.com": {
+      "name": "AFP.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The agency is a global news wire service committed to neutral, factual reporting.",
+      "country": "France",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "al arabiya english": {
+      "name": "Al Arabiya English",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The outlet reflects the geopolitical interests and foreign policy positions of its ownership.",
+      "country": "Saudi Arabia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "al jazeera": {
       "name": "Al Jazeera",
@@ -28,6 +190,87 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "analytics india magazine": {
+      "name": "Analytics India Magazine",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "analytics insight": {
+      "name": "Analytics Insight",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "andro-news": {
+      "name": "Andro-News",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "International",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "android authority": {
+      "name": "Android Authority",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "International",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "android police": {
+      "name": "Android Police",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "International",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "ani news": {
+      "name": "ANI News",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The outlet is widely noted for its alignment with the current government's narrative.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "antigua news": {
+      "name": "Antigua News",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Antigua and Barbuda",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "aol.com": {
+      "name": "AOL.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "ap news": {
       "name": "AP News",
       "lean": "center",
@@ -36,6 +279,177 @@
       "country": "",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "apac media": {
+      "name": "APAC Media",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "appleinsider": {
+      "name": "AppleInsider",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "arabian business": {
+      "name": "Arabian Business",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "United Arab Emirates",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "argus english": {
+      "name": "Argus English",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "International",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "armenpress": {
+      "name": "Armenpress",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Armenia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "arn news centre": {
+      "name": "ARN News Centre",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage within the regulatory framework of the UAE.",
+      "country": "United Arab Emirates",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "ascendants.in": {
+      "name": "ascendants.in",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "asharq al-awsat english": {
+      "name": "ASHARQ AL-AWSAT English",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This outlet is known for its alignment with Saudi Arabian interests and regional perspectives.",
+      "country": "Saudi Arabia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "asia times": {
+      "name": "Asia Times",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This outlet provides regional analysis with a focus on geopolitical and economic issues.",
+      "country": "Hong Kong",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "asian mail": {
+      "name": "Asian Mail",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "asianet newsable": {
+      "name": "Asianet Newsable",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "atlanta news first": {
+      "name": "Atlanta News First",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "audacy": {
+      "name": "Audacy",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "awaz the voice": {
+      "name": "Awaz The Voice",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet focuses on promoting pluralism and social harmony in its reporting.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "axios": {
+      "name": "Axios",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for its concise, fact-based reporting style.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "balkan insight": {
+      "name": "Balkan Insight",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for investigative journalism and neutral reporting on regional issues.",
+      "country": "Balkans",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "baltimore sun": {
+      "name": "Baltimore Sun",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet maintains a traditional editorial stance on local and national issues.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bangkok post": {
+      "name": "Bangkok Post",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for providing independent reporting within the Thai media landscape.",
+      "country": "Thailand",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bangladesh sangbad sangstha (bss)": {
+      "name": "Bangladesh Sangbad Sangstha (BSS)",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Bangladesh",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "banglanews24": {
       "name": "Banglanews24",
@@ -55,6 +469,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "barchart.com": {
+      "name": "Barchart.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bay news 9": {
+      "name": "Bay News 9",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "bbc": {
       "name": "BBC",
       "lean": "center",
@@ -63,6 +495,15 @@
       "country": "United Kingdom",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "bbn times": {
+      "name": "BBN Times",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "International",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "bcci": {
       "name": "BCCI",
@@ -73,14 +514,41 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "bdnews24.com": {
+      "name": "bdnews24.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for providing mainstream news coverage in Bangladesh.",
+      "country": "Bangladesh",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "beebom": {
+      "name": "Beebom",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "beritajejaring.co.id": {
       "name": "BeritaJejaring.co.id",
       "lean": "unknown",
       "status": "draft",
-      "reason": "The outlet is a local news site with insufficient information to determine a consistent editorial lean.",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
       "country": "Indonesia",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "bfsi.economictimes.indiatimes.com": {
+      "name": "bfsi.economictimes.indiatimes.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "bhaskar english": {
       "name": "Bhaskar English",
@@ -91,14 +559,131 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "big news network.com": {
+      "name": "Big News Network.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "biggo finance": {
+      "name": "BigGo Finance",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "International",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "billboard": {
+      "name": "Billboard",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bloomberg.com": {
+      "name": "Bloomberg.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is primarily focused on financial and business news with a neutral reporting style.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "blueprint newspapers": {
+      "name": "Blueprint Newspapers",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The outlet is known for its historical ties to political figures and conservative viewpoints.",
+      "country": "Nigeria",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bmi": {
+      "name": "BMI",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "International",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bno news": {
+      "name": "BNO News",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for providing objective, wire-style news reporting.",
+      "country": "Netherlands",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bol news": {
+      "name": "Bol News",
+      "lean": "right",
+      "status": "draft",
+      "reason": "The outlet is widely recognized for its nationalist editorial stance and alignment with right-wing political figures in Pakistan.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bollywood bubble": {
+      "name": "Bollywood Bubble",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bored panda": {
+      "name": "Bored Panda",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "International",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bozeman daily chronicle": {
+      "name": "Bozeman Daily Chronicle",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local newspaper that provides general news coverage without a clear partisan editorial bias.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "breakingthenews.net": {
+      "name": "Breakingthenews.net",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "International",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "bsinews.id": {
       "name": "bsinews.id",
       "lean": "unknown",
       "status": "draft",
-      "reason": "The site primarily functions as a university-affiliated news portal with limited political editorializing.",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
       "country": "Indonesia",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "business recorder": {
+      "name": "Business Recorder",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Pakistan",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "business standard": {
       "name": "Business Standard",
@@ -118,6 +703,123 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "business upturn": {
+      "name": "Business Upturn",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "businessline": {
+      "name": "BusinessLine",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides professional business and economic reporting.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "businesstoday malaysia": {
+      "name": "BusinessToday Malaysia",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Malaysia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "bw businessworld": {
+      "name": "BW Businessworld",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "caclubindia": {
+      "name": "CAclubindia",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "caledonian record": {
+      "name": "Caledonian Record",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "castanet": {
+      "name": "Castanet",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Canada",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "cbs news": {
+      "name": "CBS News",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is widely considered to provide mainstream, fact-based reporting.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "cecil daily": {
+      "name": "Cecil Daily",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "cedarnews.net": {
+      "name": "cedarnews.net",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "cgtn": {
+      "name": "CGTN",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "China",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "charlotte observer": {
+      "name": "Charlotte Observer",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet maintains a traditional editorial stance consistent with mainstream local journalism.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "chicago sun-times": {
+      "name": "Chicago Sun-Times",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet has a documented history of endorsing Democratic candidates and maintaining a liberal editorial stance.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "china daily global edition": {
       "name": "China Daily Global Edition",
       "lean": "unknown",
@@ -126,6 +828,60 @@
       "country": "",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "chinadailyhk": {
+      "name": "chinadailyhk",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "China",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "chronicleonline.com": {
+      "name": "chronicleonline.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "citinewsroom.com": {
+      "name": "CitiNewsroom.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Ghana",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "cleveland.com": {
+      "name": "Cleveland.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local news outlet that provides general reporting for the Cleveland area.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "click2houston": {
+      "name": "Click2Houston",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "cna": {
+      "name": "CNA",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for reporting that aligns with the government's general policy framework.",
+      "country": "Singapore",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "cnbc": {
       "name": "CNBC",
@@ -145,6 +901,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "cnet": {
+      "name": "CNET",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "cnn": {
       "name": "CNN",
       "lean": "lean_left",
@@ -153,6 +918,69 @@
       "country": "",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "coinpaper": {
+      "name": "Coinpaper",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "connected to india": {
+      "name": "Connected to India",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "connectedtoindia.com": {
+      "name": "connectedtoindia.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "corsicana daily sun": {
+      "name": "Corsicana Daily Sun",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "couriernews.com": {
+      "name": "couriernews.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "cricinfo": {
+      "name": "Cricinfo",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "crypto briefing": {
+      "name": "Crypto Briefing",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "curly tales": {
       "name": "Curly Tales",
@@ -163,6 +991,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "cw39 houston": {
+      "name": "CW39 Houston",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "cwibc.co.id": {
       "name": "cwibc.co.id",
       "lean": "unknown",
@@ -171,6 +1008,15 @@
       "country": "Indonesia",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "cyprus mail": {
+      "name": "Cyprus Mail",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for providing independent reporting and maintaining a centrist editorial position on domestic issues.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "daijiworld": {
       "name": "Daijiworld",
@@ -190,6 +1036,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "daily journal": {
+      "name": "Daily Journal",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "daily mirror - sri lanka": {
       "name": "Daily Mirror - Sri Lanka",
       "lean": "unknown",
@@ -199,14 +1054,41 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "daily observer": {
+      "name": "Daily Observer",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Gambia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "daily sabah": {
+      "name": "Daily Sabah",
+      "lean": "right",
+      "status": "draft",
+      "reason": "The outlet is widely recognized for its strong pro-government editorial stance.",
+      "country": "Turkey",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "daily sun": {
+      "name": "Daily Sun",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a mainstream newspaper with a generally neutral editorial tone.",
+      "country": "Bangladesh",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "daily thanthi": {
       "name": "Daily Thanthi",
       "lean": "center",
       "status": "draft",
-      "reason": "The outlet is a widely circulated regional newspaper known for maintaining a neutral reporting style.",
+      "reason": "The outlet is a major regional newspaper known for maintaining a neutral stance on political issues.",
       "country": "India",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
     },
     "daily times of bangladesh": {
       "name": "Daily Times Of Bangladesh",
@@ -216,6 +1098,15 @@
       "country": "Bangladesh",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "daily tribune": {
+      "name": "Daily Tribune",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The outlet has historically demonstrated support for conservative political figures and policies.",
+      "country": "Philippines",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "dailyhunt": {
       "name": "Dailyhunt",
@@ -235,6 +1126,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "dalal street investment journal": {
+      "name": "Dalal Street Investment Journal",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "dawn": {
       "name": "Dawn",
       "lean": "lean_left",
@@ -244,6 +1144,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "dc news now": {
+      "name": "DC News Now",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local news station focused on regional reporting.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "dd india": {
+      "name": "DD India",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "dd news": {
       "name": "DD News",
       "lean": "unknown",
@@ -252,6 +1170,15 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "deadline": {
+      "name": "Deadline",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "deccan chronicle": {
       "name": "Deccan Chronicle",
@@ -270,6 +1197,60 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "delawareonline.com": {
+      "name": "Delawareonline.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage without a consistent partisan editorial record.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "demokratis.co.id": {
+      "name": "Demokratis.co.id",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Indonesia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "deshabhimani": {
+      "name": "Deshabhimani",
+      "lean": "left",
+      "status": "draft",
+      "reason": "The outlet is the official newspaper of the Communist Party of India (Marxist) in Kerala.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "destructoid": {
+      "name": "Destructoid",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "digital boom": {
+      "name": "Digital Boom",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "digital trends": {
+      "name": "Digital Trends",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "dinamani": {
       "name": "Dinamani",
@@ -298,6 +1279,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "dubai eye 103.8": {
+      "name": "Dubai Eye 103.8",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet operates within the regulatory framework of the UAE and maintains a neutral stance.",
+      "country": "UAE",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "dw.com": {
       "name": "DW.com",
       "lean": "center",
@@ -315,6 +1305,60 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "eagle-tribune": {
+      "name": "Eagle-Tribune",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "egyptian gazette": {
+      "name": "Egyptian Gazette",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Egypt",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "eia.media": {
+      "name": "eia.media",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "electronics.economictimes.indiatimes.com": {
+      "name": "electronics.economictimes.indiatimes.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "emirates 24|7": {
+      "name": "Emirates 24|7",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a general news source that adheres to local media standards.",
+      "country": "UAE",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "energy news beat": {
+      "name": "Energy News Beat",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "et bfsi": {
       "name": "ET BFSI",
@@ -343,6 +1387,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "etcfo.com": {
+      "name": "ETCFO.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "ethospitalityworld": {
+      "name": "ETHospitalityWorld",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "etv bharat": {
       "name": "ETV Bharat",
       "lean": "center",
@@ -351,6 +1413,33 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "euronews.com": {
+      "name": "Euronews.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for providing a broad, pan-European perspective on current affairs.",
+      "country": "EU",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "facebook": {
+      "name": "Facebook",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "federal reserve bank of st. louis": {
+      "name": "Federal Reserve Bank of St. Louis",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "firstpost": {
       "name": "Firstpost",
@@ -379,6 +1468,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "fortune": {
+      "name": "Fortune",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "fortune india": {
       "name": "Fortune India",
       "lean": "center",
@@ -388,14 +1486,77 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "fox 29 philadelphia": {
+      "name": "FOX 29 Philadelphia",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "fox 5 dc": {
+      "name": "FOX 5 DC",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "fox 59": {
+      "name": "Fox 59",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "fox news": {
+      "name": "Fox News",
+      "lean": "right",
+      "status": "draft",
+      "reason": "The outlet is widely recognized for its conservative-leaning opinion programming and editorial stance.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "fox6 news milwaukee": {
+      "name": "FOX6 News Milwaukee",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "france 24": {
       "name": "France 24",
       "lean": "center",
       "status": "draft",
-      "reason": "The outlet is a state-funded international broadcaster that maintains a neutral editorial standard.",
+      "reason": "The outlet is a public broadcaster known for maintaining a balanced editorial approach.",
       "country": "France",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "fraser valley today": {
+      "name": "Fraser Valley Today",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Canada",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "free malaysia today": {
+      "name": "Free Malaysia Today",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for providing independent news coverage with a focus on national issues.",
+      "country": "Malaysia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "free press journal": {
       "name": "Free Press Journal",
@@ -406,6 +1567,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "free press kashmir": {
+      "name": "Free Press Kashmir",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet is known for its critical reporting on regional political and human rights issues.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "frontline magazine": {
       "name": "Frontline Magazine",
       "lean": "left",
@@ -414,6 +1584,78 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "gadget bridge": {
+      "name": "Gadget Bridge",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "gadget.qoo10.co.id": {
+      "name": "gadget.qoo10.co.id",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Indonesia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "gagadget.com": {
+      "name": "Gagadget.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "gamedaily": {
+      "name": "GameDaily",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "gcaptain": {
+      "name": "gCaptain",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "geeky gadgets": {
+      "name": "Geeky Gadgets",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "UK",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "geo news": {
+      "name": "Geo News",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet is often perceived as having a critical stance toward the military and conservative political establishments.",
+      "country": "Pakistan",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "gizmochina": {
+      "name": "Gizmochina",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "China",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "goodreturns": {
       "name": "Goodreturns",
@@ -442,6 +1684,105 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "gujarat samachar": {
+      "name": "Gujarat Samachar",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a major regional newspaper that generally maintains a neutral editorial stance.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "gulf news": {
+      "name": "Gulf News",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a major regional newspaper that adheres to local media standards.",
+      "country": "UAE",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "gulf times": {
+      "name": "Gulf Times",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a major regional newspaper that adheres to local media standards.",
+      "country": "Qatar",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "haberler.com": {
+      "name": "Haberler.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "Turkey",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "hamro patro": {
+      "name": "Hamro Patro",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "happy mag": {
+      "name": "Happy Mag",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "hello vizag": {
+      "name": "Hello Vizag",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "henry herald": {
+      "name": "Henry Herald",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "herald bulletin": {
+      "name": "Herald Bulletin",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "herald-banner": {
+      "name": "Herald-Banner",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "hindu tamil thisai": {
+      "name": "Hindu Tamil Thisai",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This publication is part of The Hindu Group and maintains a generally centrist editorial stance.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "hindustan times": {
       "name": "Hindustan Times",
       "lean": "center",
@@ -453,12 +1794,12 @@
     },
     "hindusthan samachar english": {
       "name": "Hindusthan Samachar English",
-      "lean": "lean_right",
+      "lean": "right",
       "status": "draft",
-      "reason": "The agency is widely associated with reporting that aligns with nationalist perspectives.",
+      "reason": "The agency is known for its ideological alignment with right-wing nationalist perspectives in India.",
       "country": "India",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
     },
     "hiru news": {
       "name": "Hiru News",
@@ -469,6 +1810,42 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "hoodline": {
+      "name": "Hoodline",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "howl.link": {
+      "name": "Howl.Link",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "https://streamlinefeed.co.ke/": {
+      "name": "https://streamlinefeed.co.ke/",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Kenya",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "https://www.businesstimes-bd.com/": {
+      "name": "https://www.businesstimes-bd.com/",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Bangladesh",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "https://www.indiagazette.com/": {
       "name": "https://www.indiagazette.com/",
       "lean": "unknown",
@@ -478,14 +1855,77 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "https://www.thetraveler.org/": {
+      "name": "https://www.thetraveler.org/",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "hyderabad mail": {
+      "name": "Hyderabad Mail",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "ibtimes india": {
+      "name": "IBTimes India",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet focuses on business and general news with a neutral reporting style.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "idaho state journal": {
+      "name": "Idaho State Journal",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "ign india": {
       "name": "IGN India",
       "lean": "unknown",
       "status": "draft",
-      "reason": "The outlet focuses exclusively on entertainment, gaming, and technology news.",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
       "country": "India",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "imdb": {
+      "name": "IMDb",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "inc42": {
+      "name": "Inc42",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "india business trade": {
+      "name": "India Business Trade",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "india news network": {
       "name": "India News Network",
@@ -518,10 +1958,10 @@
       "name": "India's News.Net",
       "lean": "unknown",
       "status": "draft",
-      "reason": "This is an automated news aggregator site rather than a traditional editorial news outlet.",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
       "country": "India",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
     },
     "india.com": {
       "name": "India.com",
@@ -532,14 +1972,50 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "indiaipo": {
+      "name": "IndiaIPO",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "indian psu": {
+      "name": "Indian PSU",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "indian television dot com": {
       "name": "Indian Television Dot Com",
       "lean": "unknown",
       "status": "draft",
-      "reason": "The site is a trade publication focused on the business of the television and media industry.",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
       "country": "India",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "indiana public media": {
+      "name": "Indiana Public Media",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a public media organization that adheres to journalistic standards of neutrality.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "indiatimes": {
+      "name": "Indiatimes",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a general news portal that covers a broad range of topics without a consistent political bias.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "indtoday": {
       "name": "INDToday",
@@ -559,6 +2035,33 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "inkl": {
+      "name": "inkl",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "Australia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "inquirer.com": {
+      "name": "Inquirer.com",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The publication is known for its liberal-leaning editorial board and reporting.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "inquisitr": {
+      "name": "Inquisitr",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a digital news site that covers general interest topics with a focus on viral content.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "inshorts": {
       "name": "Inshorts",
       "lean": "unknown",
@@ -568,6 +2071,60 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "international business times australia": {
+      "name": "International Business Times Australia",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet maintains a focus on business and general news with a neutral editorial approach.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "internazionale": {
+      "name": "Internazionale",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This publication translates and curates international news and opinion pieces from diverse sources.",
+      "country": "Italy",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "investing.com": {
+      "name": "Investing.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "investing.com india": {
+      "name": "Investing.com India",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "investing.com south africa": {
+      "name": "Investing.com South Africa",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "South Africa",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "investinglive": {
+      "name": "investingLive",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "iol": {
       "name": "IOL",
       "lean": "unknown",
@@ -576,6 +2133,15 @@
       "country": "South Africa",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "jagonews24": {
+      "name": "Jagonews24",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a major Bangladeshi news portal that generally maintains a neutral reporting stance.",
+      "country": "Bangladesh",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "jagran josh": {
       "name": "Jagran Josh",
@@ -595,6 +2161,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "jeevanutsahnews.in": {
+      "name": "jeevanutsahnews.in",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "journalarta": {
+      "name": "JournalArta",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Unknown",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "kalinga tv": {
       "name": "Kalinga TV",
       "lean": "unknown",
@@ -612,6 +2196,15 @@
       "country": "",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "karlobag.eu": {
+      "name": "KarloBag.eu",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "kashmir independent media service": {
       "name": "Kashmir Independent Media Service",
@@ -658,6 +2251,105 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "kelo-am": {
+      "name": "KELO-AM",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "keloland.com": {
+      "name": "KELOLAND.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local television news outlet that follows standard journalistic practices.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "kerala9.com": {
+      "name": "Kerala9.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "khaama press": {
+      "name": "Khaama Press",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is an independent news agency covering Afghanistan with a focus on objective reporting.",
+      "country": "Afghanistan",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "khaleej times": {
+      "name": "Khaleej Times",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a UAE-based newspaper that generally aligns with government policy while covering general news.",
+      "country": "UAE",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "klse screener": {
+      "name": "KLSE Screener",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Malaysia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "kokomo tribune": {
+      "name": "Kokomo Tribune",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "kptv": {
+      "name": "KPTV",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "ktar news 92.3 fm": {
+      "name": "KTAR News 92.3 FM",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "ktla": {
+      "name": "KTLA",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "ktvn": {
+      "name": "KTVN",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local television news station that follows standard journalistic practices.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "kursiv media узбекистан": {
       "name": "Kursiv Media Узбекистан",
       "lean": "unknown",
@@ -666,6 +2358,33 @@
       "country": "Uzbekistan",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "kuwait times": {
+      "name": "Kuwait Times",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a long-standing newspaper that provides general news coverage within the context of Kuwaiti media.",
+      "country": "Kuwait",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "laist": {
+      "name": "LAist",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a public media outlet that focuses on local news and community reporting.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "laodong.vn": {
+      "name": "Laodong.vn",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Vietnam",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "latest news from azerbaijan": {
       "name": "Latest news from Azerbaijan",
@@ -684,6 +2403,33 @@
       "country": "",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "lbc": {
+      "name": "LBC",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The station hosts a wide variety of presenters with differing political views and maintains a neutral news reporting standard.",
+      "country": "UK",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "lbci lebanon": {
+      "name": "LBCI Lebanon",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a major private television network that maintains a broad editorial approach.",
+      "country": "Lebanon",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "lifehacker": {
+      "name": "Lifehacker",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "limapagi": {
       "name": "Limapagi",
@@ -730,14 +2476,32 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "los angeles times": {
+      "name": "Los Angeles Times",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The publication is known for its progressive editorial board and consistent focus on liberal policy issues.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "macrumors": {
+      "name": "MacRumors",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "magzter": {
       "name": "Magzter",
       "lean": "unknown",
       "status": "draft",
-      "reason": "Magzter is a digital magazine newsstand platform that aggregates content from various publishers.",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
       "country": "India",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
     },
     "maktoob": {
       "name": "Maktoob",
@@ -748,6 +2512,42 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "malaysiakini": {
+      "name": "Malaysiakini",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet is known for its independent reporting and critical stance toward the government.",
+      "country": "Malaysia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "mangalore today": {
+      "name": "Mangalore Today",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "marietta daily journal": {
+      "name": "Marietta Daily Journal",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The publication has a history of endorsing conservative candidates and positions.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "marketscreener.com": {
+      "name": "marketscreener.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "mashable": {
       "name": "Mashable",
       "lean": "unknown",
@@ -757,6 +2557,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "mashable india": {
+      "name": "Mashable India",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "mashable sea": {
+      "name": "Mashable SEA",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "mathrubhumi english": {
       "name": "Mathrubhumi English",
       "lean": "center",
@@ -765,6 +2583,42 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "meaww news": {
+      "name": "MEAWW News",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet focuses on entertainment and general news with no consistent political editorial bias.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "medyapress": {
+      "name": "MedyaPress",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Turkey",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "mehr news agency": {
+      "name": "Mehr News Agency",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Iran",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "men's journal": {
+      "name": "Men's Journal",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "metro vaartha": {
       "name": "Metro Vaartha",
@@ -784,6 +2638,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "middle east eye": {
+      "name": "Middle East Eye",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "Media analysis often identifies this outlet as having a critical perspective on regional governments and Western foreign policy.",
+      "country": "UK",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "millenniumpost": {
       "name": "MillenniumPost",
       "lean": "unknown",
@@ -792,6 +2655,15 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "milwaukee journal sentinel": {
+      "name": "Milwaukee Journal Sentinel",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet has a documented history of endorsing Democratic candidates and maintaining a liberal editorial stance.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "minute mirror": {
       "name": "Minute Mirror",
@@ -802,6 +2674,42 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "mission local": {
+      "name": "Mission Local",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet focuses on community reporting with a progressive perspective on local urban issues.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "mlq.ai": {
+      "name": "MLQ.ai",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "modern diplomacy": {
+      "name": "Modern Diplomacy",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet publishes analysis on international relations from a variety of contributors without a singular editorial stance.",
+      "country": "European Union",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "modern ghana": {
+      "name": "Modern Ghana",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "Ghana",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "moneycontrol.com": {
       "name": "Moneycontrol.com",
       "lean": "center",
@@ -810,6 +2718,69 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "multibagg ai": {
+      "name": "Multibagg AI",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "munsif news 24x7": {
+      "name": "Munsif News 24x7",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a regional news channel that maintains a general news reporting format.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "my mobile india": {
+      "name": "My Mobile India",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "mynewsla.com": {
+      "name": "MyNewsLA.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "mysa": {
+      "name": "MySA",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This outlet is a digital news site owned by Hearst Communications that provides general news coverage.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "nacionale": {
+      "name": "Nacionale",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet is known for its critical stance toward the government in Kosovo.",
+      "country": "Kosovo",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "nagpur today": {
+      "name": "Nagpur Today",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "nakkheeran": {
       "name": "Nakkheeran",
@@ -829,6 +2800,51 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "nation thailand": {
+      "name": "Nation Thailand",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet maintains a generally neutral editorial position on Thai domestic politics.",
+      "country": "Thailand",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "national herald": {
+      "name": "National Herald",
+      "lean": "left",
+      "status": "draft",
+      "reason": "The outlet was founded by the Indian National Congress and maintains a pro-Congress editorial perspective.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "nbc 5 chicago": {
+      "name": "NBC 5 Chicago",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "nbc bay area": {
+      "name": "NBC Bay Area",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "nbc los angeles": {
+      "name": "NBC Los Angeles",
+      "lean": "center",
+      "status": "draft",
+      "reason": "As a local affiliate of a major network, it adheres to standard journalistic practices for local news reporting.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "nbc news": {
       "name": "NBC News",
       "lean": "lean_left",
@@ -837,6 +2853,15 @@
       "country": "USA",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "nbc10 philadelphia": {
+      "name": "NBC10 Philadelphia",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local television station that follows standard journalistic practices for local news.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "ndtv": {
       "name": "NDTV",
@@ -856,6 +2881,51 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "nepal samaj": {
+      "name": "Nepal Samaj",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "new age bd": {
+      "name": "New Age BD",
+      "lean": "left",
+      "status": "draft",
+      "reason": "The outlet is known for its critical and independent reporting on the Bangladeshi government.",
+      "country": "Bangladesh",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "new york post": {
+      "name": "New York Post",
+      "lean": "right",
+      "status": "draft",
+      "reason": "The newspaper is known for its conservative editorial stance and opinion coverage.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "news live": {
+      "name": "News Live",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The outlet is often associated with pro-government and nationalist editorial perspectives.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "news of bahrain": {
+      "name": "News of Bahrain",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "news on air": {
       "name": "News On AIR",
       "lean": "unknown",
@@ -864,6 +2934,15 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "news.lavx.hu": {
+      "name": "news.lavx.hu",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Hungary",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "news18": {
       "name": "News18",
@@ -919,6 +2998,51 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "newsfirst.": {
+      "name": "Newsfirst.",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage in Sri Lanka without a clear partisan editorial bias.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "newsghana": {
+      "name": "NewsGhana",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Ghana",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "newsmax": {
+      "name": "Newsmax",
+      "lean": "right",
+      "status": "draft",
+      "reason": "The outlet is widely recognized for its conservative-leaning editorial stance and reporting.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "newsnation": {
+      "name": "NewsNation",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet markets itself as a neutral alternative to partisan cable news networks.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "newsweek": {
+      "name": "Newsweek",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet has shifted its editorial stance over time and currently maintains a mix of perspectives.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "newswire": {
       "name": "Newswire",
       "lean": "unknown",
@@ -927,6 +3051,33 @@
       "country": "Global",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "nieuwskoerier.nl": {
+      "name": "Nieuwskoerier.nl",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "Netherlands",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "nine.com.au": {
+      "name": "Nine.com.au",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage with a centrist editorial approach.",
+      "country": "Australia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "nj.com": {
+      "name": "NJ.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage without a consistent partisan editorial record.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "nktv": {
       "name": "NKTV",
@@ -937,6 +3088,60 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "nokiapoweruser.com": {
+      "name": "nokiapoweruser.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "notebookcheck": {
+      "name": "Notebookcheck",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "npr": {
+      "name": "NPR",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "Media bias assessments frequently categorize its reporting and editorial focus as leaning left.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "nst online": {
+      "name": "NST Online",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a long-standing general news publication in Malaysia with a generally pro-establishment stance.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "nz herald": {
+      "name": "NZ Herald",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet maintains a centrist editorial position on New Zealand politics.",
+      "country": "New Zealand",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "observer voice": {
+      "name": "Observer Voice",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "odisha bytes": {
       "name": "Odisha Bytes",
       "lean": "unknown",
@@ -946,6 +3151,78 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "odt": {
+      "name": "ODT",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The Otago Daily Times is a regional newspaper with a generally neutral editorial record.",
+      "country": "New Zealand",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "oman observer": {
+      "name": "Oman Observer",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Oman",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "one america news network": {
+      "name": "One America News Network",
+      "lean": "right",
+      "status": "draft",
+      "reason": "The network is widely recognized for its conservative editorial perspective and support for right-leaning political figures.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "oneindia": {
+      "name": "Oneindia",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage without a consistent partisan editorial bias.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "onlinekhabar english news": {
+      "name": "OnlineKhabar English News",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage in Nepal with a neutral editorial approach.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "onmanorama": {
+      "name": "Onmanorama",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage in India without a clear partisan editorial bias.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "open magazine": {
+      "name": "Open Magazine",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The magazine is known for its center-right editorial perspective on Indian politics.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "operativ məlumat mərkəzi": {
+      "name": "Operativ Məlumat Mərkəzi",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Azerbaijan",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "organiser": {
       "name": "Organiser",
       "lean": "right",
@@ -954,6 +3231,24 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "oskaloosa herald": {
+      "name": "Oskaloosa Herald",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "ottumwa courier": {
+      "name": "Ottumwa Courier",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "outlook india": {
       "name": "Outlook India",
@@ -968,10 +3263,28 @@
       "name": "Outlook Respawn",
       "lean": "unknown",
       "status": "draft",
-      "reason": "This is a specialized gaming and technology section of a larger media group.",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
       "country": "India",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "paidfreedroid": {
+      "name": "PaidFreeDroid",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "pakistan observer": {
+      "name": "Pakistan Observer",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage with a generally pro-establishment editorial stance.",
+      "country": "Pakistan",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "parade magazine": {
       "name": "Parade Magazine",
@@ -982,6 +3295,78 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "patna press": {
+      "name": "Patna Press",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "patrika news": {
+      "name": "Patrika News",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage in India without a clear partisan editorial bias.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "pcquest": {
+      "name": "PCQuest",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "peepingmoon.com": {
+      "name": "peepingmoon.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "people.com": {
+      "name": "People.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "peradaban.id": {
+      "name": "Peradaban.id",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Indonesia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "periskopi": {
+      "name": "Periskopi",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Kosovo",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "perthnow": {
+      "name": "PerthNow",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage in Australia with a neutral editorial approach.",
+      "country": "Australia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "pgurus": {
       "name": "PGurus",
       "lean": "right",
@@ -991,6 +3376,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "philenews": {
+      "name": "Philenews",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage in Cyprus with a neutral editorial approach.",
+      "country": "Cyprus",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "phillyburbs": {
+      "name": "PhillyBurbs",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "phonearena": {
       "name": "PhoneArena",
       "lean": "unknown",
@@ -999,6 +3402,51 @@
       "country": "",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "pinkvilla": {
+      "name": "Pinkvilla",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "pocket-lint": {
+      "name": "Pocket-lint",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "UK",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "political wire": {
+      "name": "Political Wire",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet is known for its focus on Democratic-leaning political analysis and news aggregation.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "politico": {
+      "name": "Politico",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for its objective reporting on political processes despite occasional internal bias in opinion pieces.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "politis - to the point": {
+      "name": "POLITIS - To the point",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage in Cyprus with a neutral editorial approach.",
+      "country": "Cyprus",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "pragativadi": {
       "name": "Pragativadi",
@@ -1018,6 +3466,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "prashant news": {
+      "name": "Prashant News",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "press information bureau": {
       "name": "Press Information Bureau",
       "lean": "unknown",
@@ -1036,6 +3493,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "presstv": {
+      "name": "PressTV",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Iran",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "prime minister of canada": {
+      "name": "Prime Minister of Canada",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Canada",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "primexbt": {
       "name": "PrimeXBT",
       "lean": "unknown",
@@ -1044,6 +3519,15 @@
       "country": "Global",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "propnewstime": {
+      "name": "PropNewsTime",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "punch newspapers": {
       "name": "Punch Newspapers",
@@ -1054,6 +3538,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "pune mirror": {
+      "name": "Pune Mirror",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a general-interest newspaper that maintains a neutral reporting style.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "pune pulse": {
+      "name": "PUNE PULSE",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "puthiyathalaimurai": {
       "name": "Puthiyathalaimurai",
       "lean": "center",
@@ -1062,6 +3564,33 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "qazinform": {
+      "name": "Qazinform",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Kazakhstan",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "radaronline": {
+      "name": "RadarOnline",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "radio moldova": {
+      "name": "Radio Moldova",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Moldova",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "rediff moneywiz": {
       "name": "Rediff MoneyWiz",
@@ -1099,6 +3628,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "revista merca2.0": {
+      "name": "Revista Merca2.0",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Mexico",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "rfi": {
+      "name": "RFI",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "France",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "rising kashmir": {
       "name": "Rising Kashmir",
       "lean": "unknown",
@@ -1107,6 +3654,24 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "rnz": {
+      "name": "RNZ",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a public broadcaster with a mandate for impartial reporting.",
+      "country": "New Zealand",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "rock hill herald": {
+      "name": "Rock Hill Herald",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet maintains a traditional local reporting focus with a record of non-partisan editorial endorsements.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "rock paper shotgun": {
       "name": "Rock Paper Shotgun",
@@ -1117,6 +3682,42 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "root-nation.com": {
+      "name": "Root-Nation.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "rte.ie": {
+      "name": "RTE.ie",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Ireland",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "rtv news": {
+      "name": "RTV News",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Bangladesh",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "sakshi post": {
+      "name": "Sakshi Post",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet is owned by a prominent politician and reflects the views of the YSR Congress Party.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "samaa tv": {
       "name": "samaa tv",
       "lean": "unknown",
@@ -1126,6 +3727,78 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "sammobile": {
+      "name": "SamMobile",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "sammy fans": {
+      "name": "Sammy Fans",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "sammyguru": {
+      "name": "SammyGuru",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "san francisco chronicle": {
+      "name": "San Francisco Chronicle",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet is widely recognized for its liberal editorial positions on regional and national issues.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "sarasota herald-tribune": {
+      "name": "Sarasota Herald-Tribune",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local newspaper that maintains a traditional editorial approach.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "saudi gazette": {
+      "name": "Saudi Gazette",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "Saudi Arabia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "sbs": {
+      "name": "SBS",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a public broadcaster with a mandate for balanced and multicultural reporting.",
+      "country": "Australia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "screenrant": {
+      "name": "ScreenRant",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "scroll.in": {
       "name": "Scroll.in",
       "lean": "lean_left",
@@ -1134,6 +3807,24 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "seoul economic daily": {
+      "name": "Seoul Economic Daily",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "South Korea",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "shattered.io": {
+      "name": "shattered.io",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Global",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "sky news": {
       "name": "Sky News",
@@ -1153,6 +3844,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "social news xyz": {
+      "name": "Social News XYZ",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "south china morning post": {
       "name": "South China Morning Post",
       "lean": "center",
@@ -1161,6 +3861,24 @@
       "country": "Hong Kong",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "soyacincau": {
+      "name": "SoyaCincau",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "sportskeeda": {
+      "name": "Sportskeeda",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "sri lanka guardian": {
       "name": "Sri Lanka Guardian",
@@ -1180,6 +3898,42 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "ssbcrack": {
+      "name": "SSBCrack",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "storyboard18": {
+      "name": "Storyboard18",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "stuff": {
+      "name": "Stuff",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a major news outlet that maintains a general-interest editorial stance.",
+      "country": "New Zealand",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "sunonline international": {
+      "name": "SunOnline International",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Maldives",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "swarajya": {
       "name": "Swarajya",
       "lean": "right",
@@ -1189,6 +3943,105 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "t2online": {
+      "name": "t2ONLINE",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "tallahassee democrat": {
+      "name": "Tallahassee Democrat",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local newspaper with a history of non-partisan reporting and editorial endorsements.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "tasnim": {
+      "name": "Tasnim",
+      "lean": "right",
+      "status": "draft",
+      "reason": "This outlet is widely recognized for its alignment with the Iranian government and conservative ideological positions.",
+      "country": "Iran",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "tbreak uae": {
+      "name": "Tbreak UAE",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "techcrunch": {
+      "name": "TechCrunch",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "techjuice": {
+      "name": "TechJuice",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "technobezz": {
+      "name": "Technobezz",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "techradar": {
+      "name": "TechRadar",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "techtimes vietnam": {
+      "name": "TechTimes Vietnam",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "telangana today": {
+      "name": "Telangana Today",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet is known for its alignment with the regional political party in power.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "telecomtalk": {
+      "name": "TelecomTalk",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "telegraph india": {
       "name": "Telegraph India",
       "lean": "lean_left",
@@ -1197,6 +4050,33 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "temple daily telegram": {
+      "name": "Temple Daily Telegram",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "tempo.co english": {
+      "name": "Tempo.co English",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a reputable news outlet known for investigative and independent journalism.",
+      "country": "Indonesia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "tennews.in": {
+      "name": "tennews.in",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "thanthi tv": {
       "name": "Thanthi TV",
@@ -1211,10 +4091,37 @@
       "name": "The American Bazaar",
       "lean": "center",
       "status": "draft",
-      "reason": "The publication focuses on news relevant to the Indian diaspora without a clear partisan bias.",
+      "reason": "This is a news outlet focused on the Indian diaspora with a general-interest approach.",
       "country": "United States",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "the arab weekly": {
+      "name": "The Arab Weekly",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a news outlet that provides analysis on Middle Eastern affairs with a neutral tone.",
+      "country": "United Kingdom",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the asian age": {
+      "name": "The Asian Age",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet maintains a generally centrist editorial position on Indian political issues.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the batesville daily guard": {
+      "name": "The Batesville Daily Guard",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "the bengaluru live": {
       "name": "The Bengaluru Live",
@@ -1225,6 +4132,15 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "the bloomingtonian": {
+      "name": "The Bloomingtonian",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "the blunt times": {
       "name": "The Blunt Times",
       "lean": "unknown",
@@ -1233,6 +4149,51 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "the boston globe": {
+      "name": "The Boston Globe",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet has a long-standing history of endorsing Democratic candidates and maintaining a liberal editorial board.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the business journals": {
+      "name": "The Business Journals",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the business standard": {
+      "name": "The Business Standard",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a business-focused publication that maintains a neutral editorial stance.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the business times": {
+      "name": "The Business Times",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a business-focused publication that maintains a neutral editorial stance.",
+      "country": "Singapore",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the colorado sun": {
+      "name": "The Colorado Sun",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a journalist-owned publication focused on non-partisan, fact-based reporting.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "the csr journal": {
       "name": "The CSR Journal",
@@ -1252,6 +4213,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "the daily review": {
+      "name": "The Daily Review",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the eastleigh voice": {
+      "name": "The Eastleigh Voice",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "the economic times": {
       "name": "The Economic Times",
       "lean": "center",
@@ -1260,6 +4239,78 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "the economist": {
+      "name": "The Economist",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The publication advocates for classical liberal economic and social policies.",
+      "country": "UK",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the edge malaysia": {
+      "name": "The Edge Malaysia",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a business publication known for its independent reporting.",
+      "country": "Malaysia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the edge singapore": {
+      "name": "The Edge Singapore",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a business publication known for its independent reporting.",
+      "country": "Singapore",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the express tribune": {
+      "name": "The Express Tribune",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a mainstream newspaper that generally maintains a centrist editorial position.",
+      "country": "Pakistan",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the federal": {
+      "name": "The Federal",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet provides general news coverage with a focus on objective reporting.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the financial express": {
+      "name": "The Financial Express",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a business-focused publication that maintains a neutral editorial stance.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the frederick news-post": {
+      "name": "The Frederick News-Post",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local newspaper that maintains a neutral stance in its general news coverage.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the globe and mail": {
+      "name": "The Globe and Mail",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is widely recognized for its centrist editorial stance and independent reporting.",
+      "country": "Canada",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "the guardian": {
       "name": "The Guardian",
@@ -1270,14 +4321,41 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
-    "the hawk": {
-      "name": "The Hawk",
+    "the hans india": {
+      "name": "The Hans India",
       "lean": "center",
       "status": "draft",
-      "reason": "The publication focuses on general news reporting without a clear partisan editorial stance.",
+      "reason": "This is a general-interest newspaper that maintains a neutral reporting style.",
       "country": "India",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "the hawk": {
+      "name": "The Hawk",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the hill": {
+      "name": "The Hill",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for providing neutral, non-partisan coverage of congressional and political news.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the himalayan times": {
+      "name": "The Himalayan Times",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is generally regarded as a mainstream, centrist news source in Nepal.",
+      "country": "Nepal",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "the hindu": {
       "name": "The Hindu",
@@ -1287,6 +4365,15 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "the hollywood reporter": {
+      "name": "The Hollywood Reporter",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "the independent": {
       "name": "The Independent",
@@ -1306,6 +4393,69 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "the japan times": {
+      "name": "The Japan Times",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet maintains a generally neutral editorial stance on Japanese domestic and international affairs.",
+      "country": "Japan",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the jerusalem post": {
+      "name": "The Jerusalem Post",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The publication is widely recognized for its center-right editorial perspective on Israeli politics.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the joplin globe": {
+      "name": "The Joplin Globe",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the kashmir horizon": {
+      "name": "The Kashmir Horizon",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the killeen daily herald": {
+      "name": "The Killeen Daily Herald",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the lufkin daily news": {
+      "name": "The Lufkin Daily News",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the mac observer": {
+      "name": "The Mac Observer",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "the meghalayan express": {
       "name": "The Meghalayan Express",
       "lean": "unknown",
@@ -1314,6 +4464,42 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "the motley fool": {
+      "name": "The Motley Fool",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the national": {
+      "name": "The National",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This outlet is generally considered to reflect the official perspective of the UAE government while covering international news.",
+      "country": "UAE",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the national herald": {
+      "name": "The National Herald",
+      "lean": "left",
+      "status": "draft",
+      "reason": "The publication is historically associated with the Indian National Congress party.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the national law review": {
+      "name": "The National Law Review",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "the new indian express": {
       "name": "The New Indian Express",
@@ -1333,6 +4519,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "the news international": {
+      "name": "The News International",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is generally considered to maintain a centrist editorial position within the Pakistani media landscape.",
+      "country": "Pakistan",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the news mill": {
+      "name": "The News Mill",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "the news minute": {
       "name": "The News Minute",
       "lean": "lean_left",
@@ -1341,6 +4545,15 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "the news pakistan": {
+      "name": "The News Pakistan",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "the northlines": {
       "name": "The Northlines",
@@ -1360,6 +4573,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "the rising nepal": {
+      "name": "The Rising Nepal",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the seattle times": {
+      "name": "The Seattle Times",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is known for its independent editorial board that often endorses candidates from both major parties.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "the shillong times": {
       "name": "The Shillong Times",
       "lean": "unknown",
@@ -1368,6 +4599,42 @@
       "country": "",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "the siasat daily": {
+      "name": "The Siasat Daily",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The publication is known for its focus on minority issues and generally liberal editorial positions in India.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the south first": {
+      "name": "The South First",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the standard (hk)": {
+      "name": "The Standard (HK)",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The publication is generally considered to be pro-establishment in the context of Hong Kong politics.",
+      "country": "Hong Kong",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the star": {
+      "name": "The Star",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is widely considered to have a pro-establishment editorial stance.",
+      "country": "Malaysia",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "the statesman": {
       "name": "The Statesman",
@@ -1386,6 +4653,51 @@
       "country": "Singapore",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "the sun": {
+      "name": "The Sun",
+      "lean": "right",
+      "status": "draft",
+      "reason": "The outlet is well-known for its conservative editorial positions and political endorsements.",
+      "country": "UK",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the sun chronicle": {
+      "name": "The Sun Chronicle",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the sunday guardian": {
+      "name": "The Sunday Guardian",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The publication is known for its right-leaning editorial stance on Indian political issues.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the tech portal": {
+      "name": "The Tech Portal",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the times": {
+      "name": "The Times",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The publication is historically associated with center-right editorial positions in the United Kingdom.",
+      "country": "United Kingdom",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "the times of india": {
       "name": "The Times of India",
@@ -1414,6 +4726,42 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "the tribune-democrat": {
+      "name": "The Tribune-Democrat",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the union star": {
+      "name": "The Union Star",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the verge": {
+      "name": "The Verge",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "the washington post": {
+      "name": "The Washington Post",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "The outlet is widely recognized for its liberal-leaning editorial board and reporting focus.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "the week": {
       "name": "THE WEEK",
       "lean": "center",
@@ -1422,6 +4770,42 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "the whistler newspaper": {
+      "name": "The Whistler Newspaper",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Nigeria",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "thedailyjournal.com": {
+      "name": "TheDailyJournal.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "thedailystar.com": {
+      "name": "thedailystar.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "thegamer": {
+      "name": "TheGamer",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "theopenpress.in": {
       "name": "theopenpress.in",
@@ -1441,6 +4825,33 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "thesamaja.com": {
+      "name": "thesamaja.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "thewire.in": {
+      "name": "TheWire.in",
+      "lean": "left",
+      "status": "draft",
+      "reason": "The publication is widely recognized for its progressive and left-leaning editorial stance on Indian politics.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "times kuwait": {
+      "name": "Times Kuwait",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "Kuwait",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "times now": {
       "name": "Times Now",
       "lean": "right",
@@ -1449,6 +4860,24 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "timeslive": {
+      "name": "TimesLIVE",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet generally maintains a centrist editorial approach to South African news.",
+      "country": "South Africa",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "tipranks": {
+      "name": "TipRanks",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "tom's guide": {
       "name": "Tom's Guide",
@@ -1459,6 +4888,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "traders union": {
+      "name": "Traders Union",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "tradingview": {
+      "name": "TradingView",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "tupaki english": {
       "name": "Tupaki English",
       "lean": "unknown",
@@ -1467,6 +4914,24 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "türkiye today": {
+      "name": "Türkiye Today",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "udaipur kiran": {
+      "name": "Udaipur Kiran",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "udayavani": {
       "name": "Udayavani",
@@ -1477,6 +4942,69 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "uknip": {
+      "name": "UKNIP",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "univest": {
+      "name": "Univest",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "upi": {
+      "name": "upi",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The wire service is generally recognized for providing neutral, fact-based reporting.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "upstox": {
+      "name": "Upstox",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "us news money": {
+      "name": "US News Money",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "usa today": {
+      "name": "USA Today",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is generally considered to maintain a centrist editorial position.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "vajiram & ravi": {
+      "name": "Vajiram & Ravi",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "vartha bharati": {
       "name": "Vartha Bharati",
       "lean": "lean_left",
@@ -1485,6 +5013,375 @@
       "country": "India",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "vietnam.vn": {
+      "name": "Vietnam.vn",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "vijesti.me": {
+      "name": "vijesti.me",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a major independent news outlet in Montenegro known for its investigative reporting.",
+      "country": "Montenegro",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wavy.com": {
+      "name": "WAVY.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local news outlet that provides regional reporting.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wazzuptechph": {
+      "name": "Wazzuptechph",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wbur": {
+      "name": "WBUR",
+      "lean": "lean_left",
+      "status": "draft",
+      "reason": "As a public radio station, it is generally perceived to have a liberal-leaning editorial perspective.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "we news english": {
+      "name": "WE News English",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "China",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wesh": {
+      "name": "WESH",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wgn radio 720": {
+      "name": "WGN Radio 720",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "whio tv": {
+      "name": "WHIO TV",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wibc 93.1 fm": {
+      "name": "WIBC 93.1 FM",
+      "lean": "right",
+      "status": "draft",
+      "reason": "The station is known for its conservative talk radio programming.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wilx": {
+      "name": "WILX",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "winnipeg sun": {
+      "name": "Winnipeg Sun",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The outlet is part of a media group known for its conservative editorial leanings.",
+      "country": "Canada",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wion": {
+      "name": "WION",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The outlet is known for its nationalist editorial stance on international and domestic issues.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wisn": {
+      "name": "WISN",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wjla": {
+      "name": "WJLA",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local television station that focuses on regional news coverage.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wkmg": {
+      "name": "WKMG",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wkow": {
+      "name": "WKOW",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wlfi": {
+      "name": "WLFI",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wlky": {
+      "name": "WLKY",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wlwt": {
+      "name": "WLWT",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wmtv 15 news": {
+      "name": "WMTV 15 NEWS",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wndu": {
+      "name": "WNDU",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wowk 13 news": {
+      "name": "WOWK 13 News",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wpbf": {
+      "name": "WPBF",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wplg local 10": {
+      "name": "WPLG Local 10",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wpta | 21alive | fort wayne, in": {
+      "name": "WPTA | 21Alive | Fort Wayne, IN",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wpxi": {
+      "name": "WPXI",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wral": {
+      "name": "WRAL",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "United States",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wrtv": {
+      "name": "WRTV",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wsbt": {
+      "name": "WSBT",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wsj": {
+      "name": "WSJ",
+      "lean": "lean_right",
+      "status": "draft",
+      "reason": "The publication is known for its conservative editorial page, while its news reporting is generally considered center.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wsoc tv": {
+      "name": "WSOC TV",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wsvn": {
+      "name": "WSVN",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wthr": {
+      "name": "WTHR",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wtop news": {
+      "name": "WTOP News",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wtvb": {
+      "name": "WTVB",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "wusa9": {
+      "name": "WUSA9",
+      "lean": "center",
+      "status": "draft",
+      "reason": "This is a local television station that adheres to standard journalistic practices for local news.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "www.connectedtoindia.com": {
+      "name": "www.connectedtoindia.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "www.daily-sun.com": {
+      "name": "www.daily-sun.com",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is generally considered to maintain a mainstream editorial stance.",
+      "country": "Bangladesh",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "www.newsage.in": {
+      "name": "www.newsage.in",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "www.nktv.in": {
+      "name": "www.nktv.in",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "India",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "www.suaralandak.co.id": {
       "name": "www.suaralandak.co.id",
@@ -1497,21 +5394,39 @@
     },
     "www.thehawk.in": {
       "name": "www.thehawk.in",
-      "lean": "center",
+      "lean": "unknown",
       "status": "draft",
-      "reason": "The website functions as a general news portal with no distinct political bias.",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
       "country": "India",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "www.thetraveler.org": {
+      "name": "www.thetraveler.org",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "www.yoursun.com": {
+      "name": "www.yoursun.com",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "yahoo": {
       "name": "Yahoo",
       "lean": "unknown",
       "status": "draft",
-      "reason": "Yahoo is a news aggregator that syndicates content from a wide variety of sources rather than producing its own editorial content.",
-      "country": "United States",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "USA",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
     },
     "yahoo finance": {
       "name": "Yahoo Finance",
@@ -1522,14 +5437,77 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "yahoo news singapore": {
+      "name": "Yahoo News Singapore",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "Singapore",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "yahoo news uk": {
+      "name": "Yahoo News UK",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Aggregator or platform carrying other outlets' reporting: not placed on a side.",
+      "country": "UK",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "yahoo tech": {
+      "name": "Yahoo Tech",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "yahoo! finance canada": {
+      "name": "Yahoo! Finance Canada",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "Canada",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "yeni safak english": {
       "name": "Yeni Safak English",
       "lean": "right",
       "status": "draft",
-      "reason": "The outlet is known for its strong support of the current government and conservative religious policies.",
+      "reason": "The outlet is known for its strong support of the ruling government and conservative policies.",
       "country": "Turkey",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    "ynetnews": {
+      "name": "Ynetnews",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is generally considered to provide mainstream reporting with a centrist perspective.",
+      "country": "Israel",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "your valley": {
+      "name": "Your Valley",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "USA",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "zbc news": {
+      "name": "ZBC NEWS",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     },
     "zoom news": {
       "name": "Zoom News",
@@ -1540,6 +5518,24 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "українські національні новини (унн)": {
+      "name": "Українські Національні Новини (УНН)",
+      "lean": "center",
+      "status": "draft",
+      "reason": "The outlet is a general news agency that maintains a standard reporting style.",
+      "country": "Ukraine",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
+    "برق الإمارات": {
+      "name": "برق الإمارات",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
+      "country": "",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "شبكة تواصل الإخبارية": {
       "name": "شبكة تواصل الإخبارية",
       "lean": "unknown",
@@ -1549,14 +5545,23 @@
       "source": "claude-review",
       "updated": "2026-12-13"
     },
+    "صوت الإمارات": {
+      "name": "صوت الإمارات",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "State-run or official source: not placed on a political side.",
+      "country": "UAE",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
+    },
     "وكالة سوا الإخبارية": {
       "name": "وكالة سوا الإخبارية",
-      "lean": "center",
+      "lean": "unknown",
       "status": "draft",
-      "reason": "The agency provides general news coverage focused on regional events without a clear partisan affiliation.",
+      "reason": "Not enough is known about this outlet's editorial record to place it.",
       "country": "Palestine",
       "source": "gemini:gemini-3.1-flash-lite",
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
     },
     "联合早报": {
       "name": "联合早报",
@@ -1566,6 +5571,15 @@
       "country": "Singapore",
       "source": "claude-review",
       "updated": "2026-12-13"
+    },
+    "재경일보": {
+      "name": "재경일보",
+      "lean": "unknown",
+      "status": "draft",
+      "reason": "Specialist publication that rarely covers politics: not placed on a side.",
+      "country": "South Korea",
+      "source": "gemini:gemini-3.1-flash-lite",
+      "updated": "2026-12-14"
     }
   }
 }
